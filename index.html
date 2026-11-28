@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="WhyNot Agency: Telegram-боти для бізнесу. Демо, пакети та ціни.">
+<meta name="description" content="WhyNot Agency: Telegram-боти та ІІ-асистенти для бізнесу. ІІ-чат на сайт, демо, пакети та ціни.">
 <title>WhyNot Agency</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
@@ -62,6 +62,10 @@ nav a.l:hover{color:var(--ink)}
 .slots span.on{background:var(--accent);color:var(--accent-ink)}
 .m.ok{border:1.5px solid var(--ok)}
 .m.ok b{color:var(--ok)}
+.aigrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card .btn{align-self:flex-start;margin-top:6px}
+.card ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px;flex:1}.card li{margin:4px 0}
+.badge{display:inline-block;font:600 12px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
 /* sections */
 section{padding:56px 0;border-top:1px solid var(--line)}
 section>.wrap>h2{font-size:clamp(24px,3.2vw,34px);margin-bottom:10px}
@@ -119,6 +123,7 @@ footer{padding:12px 0 40px;color:var(--mute);font-size:14px;display:flex;justify
   <a class="logo" href="#top">Why<b>Not</b> Agency</a>
   <nav>
     <a class="l" href="#demo" data-i="nav_demo"></a>
+    <a class="l" href="#ai" data-i="nav_ai"></a>
     <a class="l" href="#plans" data-i="nav_plans"></a>
     <a class="l" href="#about" data-i="nav_about"></a>
     <a class="l" href="#faq" data-i="nav_faq"></a>
@@ -166,6 +171,16 @@ footer{padding:12px 0 40px;color:var(--mute);font-size:14px;display:flex;justify
   </div>
 </div></section>
 
+<section id="ai"><div class="wrap">
+  <h2 data-i="ai_h"></h2>
+  <p class="lead" data-i="ai_p"></p>
+  <div class="aigrid">
+    <div class="card"><span class="badge" data-i="ai1_t"></span><h3 data-i="ai1_h"></h3><p data-i="ai1_p"></p><button class="btn pri" type="button" data-ai-open="salon" data-i="ai1_b"></button></div>
+    <div class="card"><span class="badge" data-i="ai2_t"></span><h3 data-i="ai2_h"></h3><p data-i="ai2_p"></p><button class="btn sec" type="button" data-ai-open="whynot" data-i="ai2_b"></button></div>
+    <div class="card"><span class="badge" data-i="ai3_t"></span><h3 data-i="ai3_h"></h3><ul><li data-i="ai3_a"></li><li data-i="ai3_b"></li><li data-i="ai3_c"></li><li data-i="ai3_d"></li></ul></div>
+  </div>
+</div></section>
+
 <section id="how"><div class="wrap">
   <h2 data-i="how_h"></h2>
   <p class="lead" data-i="how_p"></p>
@@ -183,6 +198,7 @@ footer{padding:12px 0 40px;color:var(--mute);font-size:14px;display:flex;justify
     <div class="plan top"><span class="tag" data-i="pl1_t"></span><h3 data-i="pl1_h"></h3><div class="p">$150</div><ul><li data-i="pl1_a"></li><li data-i="pl1_b"></li><li data-i="pl1_c"></li><li data-i="pl1_d"></li></ul><a class="btn pri" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
     <div class="plan"><span class="tag" data-i="pl2_t"></span><h3 data-i="pl2_h"></h3><div class="p">$300–450</div><ul><li data-i="pl2_a"></li><li data-i="pl2_b"></li><li data-i="pl2_c"></li><li data-i="pl2_d"></li></ul><a class="btn sec" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
     <div class="plan"><span class="tag" data-i="pl3_t"></span><h3 data-i="pl3_h"></h3><div class="p">$250–400</div><ul><li data-i="pl3_a"></li><li data-i="pl3_b"></li><li data-i="pl3_c"></li><li data-i="pl3_d"></li></ul><a class="btn sec" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
+    <div class="plan"><span class="tag" data-i="pl6_t"></span><h3 data-i="pl6_h"></h3><div class="p" data-i="pl6_p"></div><ul><li data-i="pl6_a"></li><li data-i="pl6_b"></li><li data-i="pl6_c"></li><li data-i="pl6_d"></li></ul><a class="btn sec" href="#ai" data-ai-open="whynot" data-i="pl6_btn"></a></div>
     <div class="plan"><span class="tag" data-i="pl4_t"></span><h3 data-i="pl4_h"></h3><div class="p" data-i="pl4_p"></div><ul><li data-i="pl4_a"></li><li data-i="pl4_b"></li><li data-i="pl4_c"></li></ul><a class="btn sec" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
     <div class="plan"><span class="tag" data-i="pl5_t"></span><h3 data-i="pl5_h"></h3><div class="p" data-i="pl5_p"></div><ul><li data-i="pl5_a"></li><li data-i="pl5_b"></li><li data-i="pl5_c"></li></ul><a class="btn sec" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
   </div>
@@ -205,6 +221,7 @@ footer{padding:12px 0 40px;color:var(--mute);font-size:14px;display:flex;justify
   <details><summary data-i="q1"></summary><p data-i="a1"></p></details>
   <details><summary data-i="q2"></summary><p data-i="a2"></p></details>
   <details><summary data-i="q3"></summary><p data-i="a3"></p></details>
+  <details><summary data-i="q5"></summary><p data-i="a5"></p></details>
   <details><summary data-i="q4"></summary><p data-i="a4"></p></details>
 </div></section>
 
@@ -220,7 +237,8 @@ footer{padding:12px 0 40px;color:var(--mute);font-size:14px;display:flex;justify
 var BOT="https://t.me/whynot_agency_demo_bot";
 var CONTACT="https://t.me/Noybioyetttt";
 var T={
-uk:{nav_demo:"Демо",nav_plans:"Пакети",nav_faq:"Питання",nav_about:"Про нас",
+uk:{nav_ai:"ІІ-чат",ai_h:"ІІ-асистент для сайту й Telegram",ai_p:"Відповідає клієнтам 24/7 своїми словами, знає ваші послуги й ціни, а заявки передає вам у Telegram. Спробуйте самі: це живий ІІ, не скрипт.",ai1_t:"Кейс · демо",ai1_h:"ІІ-адміністратор салону краси",ai1_p:"Демо-салон Lumi Beauty: ІІ відповідає про ціни, графік і майстрів та записує клієнта. Так чат працюватиме на вашому сайті.",ai1_b:"Поговорити з ІІ-адміністратором",ai2_t:"Працює на цьому сайті",ai2_h:"ІІ-консультант WhyNot",ai2_p:"Запитайте, який бот підійде вашому бізнесу і скільки це коштує. Відповідь за кілька секунд, навіть уночі.",ai2_b:"Запитати консультанта",ai3_t:"Що вміє",ai3_h:"Ваш ІІ-асистент",ai3_a:"Відповідає на питання про послуги, ціни, адресу й графік",ai3_b:"Говорить мовою клієнта: UA, RU, PL, EN",ai3_c:"Збирає ім’я й телефон і надсилає заявку вам у Telegram",ai3_d:"Чат на сайті, Telegram-бот або обидва",pl6_t:"Новинка",pl6_h:"ІІ-асистент",pl6_p:"від $400",pl6_a:"ІІ-чат на сайті або ІІ-бот у Telegram",pl6_b:"Навчений на ваших послугах і цінах",pl6_c:"Збір заявок і контактів 24/7",pl6_d:"Можна додати до будь-якого бота",pl6_btn:"Спробувати демо",q5:"Що таке ІІ-асистент і чим він відрізняється від звичайного бота?",a5:"Звичайний бот веде клієнта кнопками. ІІ-асистент розуміє питання своїми словами й відповідає як живий адміністратор, спираючись на ваші ціни та правила. Ставимо його чатом на сайт або в Telegram, від $400. Підтримка разом з оплатою ІІ: $40–60 на місяць.",
+nav_demo:"Демо",nav_plans:"Пакети",nav_faq:"Питання",nav_about:"Про нас",
 h1:"Telegram-бот, який записує клієнтів, поки ви працюєте",
 sub:"Клієнт обирає послугу, майстра та час у Telegram за хвилину. Вам приходить сповіщення, йому ‒ нагадування. Без дзвінків і переписок у директі.",
 cta_demo:"Спробувати демо",cta_plans:"Пакети та ціни",f1:"бот працює на сервері",f2:"базовий бот від",f3:"щоб пройти демо",
@@ -242,14 +260,15 @@ pl3_t:"Для навчання",pl3_h:"Онлайн-школи та інфобі
 pl4_t:"Для великих задач",pl4_h:"Enterprise",pl4_p:"від $600",pl4_a:"Інтеграція з CRM (Bitrix24, KeyCRM)",pl4_b:"Синхронізація залишків (1С / Google)",pl4_c:"Багатомовність",
 order:"Замовити",pl5_t:"Для мереж",pl5_h:"Мережа",pl5_p:"від $1 200",pl5_a:"Кілька локацій в одному боті",pl5_b:"Єдині сповіщення й облік",pl5_c:"Розрахунок під кількість точок",
 ab_h:"Як ми працюємо",ab_p:"Без сюрпризів: що, коли й за скільки, ви знаєте до початку.",ab1_h:"Спочатку демо",ab1_p:"Ви пробуєте бота й бачите, як він працює, до будь-якої оплати.",ab2_h:"Оплата 50/50",ab2_p:"Половина на старті, друга половина після запуску.",ab3_h:"Підтримка після запуску",ab3_p:"$20–40 на місяць: хостинг, правки текстів, цін і розкладу.",ab4_h:"Пишете напряму",ab4_p:"WhyNot Agency, Роман. Telegram: @Noybioyetttt.",
-pl_note:"Технічна підтримка та хостинг: $20–40 на місяць. Оплата 50/50: половина на старті, половина після запуску.",
+pl_note:"Технічна підтримка та хостинг: $20–40 на місяць, з ІІ-асистентом $40–60. Оплата 50/50: половина на старті, половина після запуску.",
 faq_h:"Часті питання",
 q1:"Що потрібно моїм клієнтам?",a1:"Лише Telegram. Бот відкривається за посиланням, установлювати нічого не треба.",
 q2:"Чи можна змінити послуги та ціни після запуску?",a2:"Так. Зміни вносимо ми в межах підтримки.",
 q3:"Скільки це коштує?",a3:"Базовий бот коштує від $150. Хостинг і підтримка: $20–40 на місяць. Складніші пакети рахуємо під задачу.",
 q4:"З чого почати?",a4:"Спробуйте демо та напишіть нам у Telegram. Обговоримо задачі й назвемо вартість.",
-end_h:"Готові спробувати?",end_p:"Напишіть у Telegram, розкажіть про ваш заклад, і ми підкажемо, який бот підійде.",end_btn:"Написати в Telegram",foot:"Telegram-боти для бізнесу"},
-ru:{nav_demo:"Демо",nav_plans:"Пакеты",nav_faq:"Вопросы",nav_about:"О нас",
+end_h:"Готові спробувати?",end_p:"Напишіть у Telegram, розкажіть про ваш заклад, і ми підкажемо, який бот підійде.",end_btn:"Написати в Telegram",foot:"Telegram-боти та ІІ-асистенти для бізнесу"},
+ru:{nav_ai:"ИИ-чат",ai_h:"ИИ-ассистент для сайта и Telegram",ai_p:"Отвечает клиентам 24/7 своими словами, знает ваши услуги и цены, а заявки передаёт вам в Telegram. Попробуйте сами: это живой ИИ, не скрипт.",ai1_t:"Кейс · демо",ai1_h:"ИИ-администратор салона красоты",ai1_p:"Демо-салон Lumi Beauty: ИИ отвечает про цены, график и мастеров и записывает клиента. Так чат будет работать на вашем сайте.",ai1_b:"Поговорить с ИИ-администратором",ai2_t:"Работает на этом сайте",ai2_h:"ИИ-консультант WhyNot",ai2_p:"Спросите, какой бот подойдёт вашему бизнесу и сколько это стоит. Ответ за несколько секунд, даже ночью.",ai2_b:"Спросить консультанта",ai3_t:"Что умеет",ai3_h:"Ваш ИИ-ассистент",ai3_a:"Отвечает на вопросы об услугах, ценах, адресе и графике",ai3_b:"Говорит на языке клиента: UA, RU, PL, EN",ai3_c:"Собирает имя и телефон и отправляет заявку вам в Telegram",ai3_d:"Чат на сайте, Telegram-бот или оба",pl6_t:"Новинка",pl6_h:"ИИ-ассистент",pl6_p:"от $400",pl6_a:"ИИ-чат на сайте или ИИ-бот в Telegram",pl6_b:"Обучен на ваших услугах и ценах",pl6_c:"Сбор заявок и контактов 24/7",pl6_d:"Можно добавить к любому боту",pl6_btn:"Попробовать демо",q5:"Что такое ИИ-ассистент и чем он отличается от обычного бота?",a5:"Обычный бот ведёт клиента кнопками. ИИ-ассистент понимает вопрос своими словами и отвечает как живой администратор, опираясь на ваши цены и правила. Ставим его чатом на сайт или в Telegram, от $400. Поддержка вместе с оплатой ИИ: $40–60 в месяц.",
+nav_demo:"Демо",nav_plans:"Пакеты",nav_faq:"Вопросы",nav_about:"О нас",
 h1:"Telegram-бот, который записывает клиентов, пока вы работаете",
 sub:"Клиент выбирает услугу, мастера и время в Telegram за минуту. Вам приходит уведомление, ему ‒ напоминание. Без звонков и переписок в директе.",
 cta_demo:"Попробовать демо",cta_plans:"Пакеты и цены",f1:"бот работает на сервере",f2:"базовый бот от",f3:"чтобы пройти демо",
@@ -271,14 +290,15 @@ pl3_t:"Для обучения",pl3_h:"Онлайн-школы и инфобиз
 pl4_t:"Для крупных задач",pl4_h:"Enterprise",pl4_p:"от $600",pl4_a:"Интеграция с CRM (Bitrix24, KeyCRM)",pl4_b:"Синхронизация остатков (1С / Google)",pl4_c:"Многоязычность",
 order:"Заказать",pl5_t:"Для сетей",pl5_h:"Сеть",pl5_p:"от $1 200",pl5_a:"Несколько локаций в одном боте",pl5_b:"Единые уведомления и учёт",pl5_c:"Расчёт под количество точек",
 ab_h:"Как мы работаем",ab_p:"Без сюрпризов: что, когда и за сколько, вы знаете до начала.",ab1_h:"Сначала демо",ab1_p:"Вы пробуете бота и видите, как он работает, до любой оплаты.",ab2_h:"Оплата 50/50",ab2_p:"Половина на старте, вторая половина после запуска.",ab3_h:"Поддержка после запуска",ab3_p:"$20–40 в месяц: хостинг, правки текстов, цен и расписания.",ab4_h:"Пишете напрямую",ab4_p:"WhyNot Agency, Роман. Telegram: @Noybioyetttt.",
-pl_note:"Техническая поддержка и хостинг: $20–40 в месяц. Оплата 50/50: половина на старте, половина после запуска.",
+pl_note:"Техническая поддержка и хостинг: $20–40 в месяц, с ИИ-ассистентом $40–60. Оплата 50/50: половина на старте, половина после запуска.",
 faq_h:"Частые вопросы",
 q1:"Что нужно моим клиентам?",a1:"Только Telegram. Бот открывается по ссылке, ничего устанавливать не нужно.",
 q2:"Можно ли изменить услуги и цены после запуска?",a2:"Да. Изменения вносим мы в рамках поддержки.",
 q3:"Сколько это стоит?",a3:"Базовый бот стоит от $150. Хостинг и поддержка: $20–40 в месяц. Более сложные пакеты считаем под задачу.",
 q4:"С чего начать?",a4:"Попробуйте демо и напишите нам в Telegram. Обсудим задачи и назовём стоимость.",
-end_h:"Готовы попробовать?",end_p:"Напишите в Telegram, расскажите о вашем заведении, и мы подскажем, какой бот подойдёт.",end_btn:"Написать в Telegram",foot:"Telegram-боты для бизнеса"},
-pl:{nav_demo:"Demo",nav_plans:"Pakiety",nav_faq:"Pytania",nav_about:"O nas",
+end_h:"Готовы попробовать?",end_p:"Напишите в Telegram, расскажите о вашем заведении, и мы подскажем, какой бот подойдёт.",end_btn:"Написать в Telegram",foot:"Telegram-боты и ИИ-ассистенты для бизнеса"},
+pl:{nav_ai:"Czat AI",ai_h:"Asystent AI na stronę i do Telegrama",ai_p:"Odpowiada klientom 24/7 własnymi słowami, zna Twoje usługi i ceny, a zgłoszenia przekazuje Ci na Telegram. Sprawdź sam: to prawdziwe AI, nie skrypt.",ai1_t:"Case · demo",ai1_h:"Recepcja AI salonu piękności",ai1_p:"Demo salonu Lumi Beauty: AI odpowiada o cenach, godzinach i specjalistach oraz zapisuje klienta. Tak czat zadziała na Twojej stronie.",ai1_b:"Porozmawiaj z recepcją AI",ai2_t:"Działa na tej stronie",ai2_h:"Konsultant AI WhyNot",ai2_p:"Zapytaj, jaki bot pasuje do Twojej firmy i ile kosztuje. Odpowiedź w kilka sekund, nawet w nocy.",ai2_b:"Zapytaj konsultanta",ai3_t:"Co potrafi",ai3_h:"Twój asystent AI",ai3_a:"Odpowiada na pytania o usługi, ceny, adres i godziny",ai3_b:"Mówi w języku klienta: UA, RU, PL, EN",ai3_c:"Zbiera imię i telefon i wysyła zgłoszenie na Twój Telegram",ai3_d:"Czat na stronie, bot w Telegramie albo oba",pl6_t:"Nowość",pl6_h:"Asystent AI",pl6_p:"od $400",pl6_a:"Czat AI na stronie lub bot AI w Telegramie",pl6_b:"Nauczony Twoich usług i cen",pl6_c:"Zbieranie zgłoszeń i kontaktów 24/7",pl6_d:"Można dodać do każdego bota",pl6_btn:"Wypróbuj demo",q5:"Czym jest asystent AI i czym różni się od zwykłego bota?",a5:"Zwykły bot prowadzi klienta przyciskami. Asystent AI rozumie pytanie zadane własnymi słowami i odpowiada jak recepcjonista, na podstawie Twoich cen i zasad. Montujemy go jako czat na stronie lub w Telegramie, od $400. Wsparcie razem z opłatą za AI: $40–60 miesięcznie.",
+nav_demo:"Demo",nav_plans:"Pakiety",nav_faq:"Pytania",nav_about:"O nas",
 h1:"Bot w Telegramie, który zapisuje klientów, gdy Ty pracujesz",
 sub:"Klient wybiera usługę, specjalistę i godzinę w Telegramie w minutę. Ty dostajesz powiadomienie, on przypomnienie. Bez telefonów i wiadomości w DM.",
 cta_demo:"Wypróbuj demo",cta_plans:"Pakiety i ceny",f1:"bot działa na serwerze",f2:"podstawowy bot od",f3:"na przejście demo",
@@ -300,14 +320,15 @@ pl3_t:"Do nauki",pl3_h:"Szkoły online i infobiznes",pl3_a:"Automatyczny lejek",
 pl4_t:"Duże projekty",pl4_h:"Enterprise",pl4_p:"od $600",pl4_a:"Integracja z CRM (Bitrix24, KeyCRM)",pl4_b:"Synchronizacja stanów (1C / Google)",pl4_c:"Wielojęzyczność",
 order:"Zamów",pl5_t:"Dla sieci",pl5_h:"Sieć",pl5_p:"od $1 200",pl5_a:"Kilka lokalizacji w jednym bocie",pl5_b:"Wspólne powiadomienia i ewidencja",pl5_c:"Wycena zależna od liczby punktów",
 ab_h:"Jak pracujemy",ab_p:"Bez niespodzianek: co, kiedy i za ile, wiesz przed startem.",ab1_h:"Najpierw demo",ab1_p:"Testujesz bota i widzisz, jak działa, przed jakąkolwiek płatnością.",ab2_h:"Płatność 50/50",ab2_p:"Połowa na start, druga połowa po uruchomieniu.",ab3_h:"Wsparcie po starcie",ab3_p:"$20–40 miesięcznie: hosting, zmiany tekstów, cen i grafiku.",ab4_h:"Piszesz bezpośrednio",ab4_p:"WhyNot Agency, Roman. Telegram: @Noybioyetttt.",
-pl_note:"Wsparcie techniczne i hosting: $20–40 miesięcznie. Płatność 50/50: połowa na start, połowa po uruchomieniu.",
+pl_note:"Wsparcie techniczne i hosting: $20–40 miesięcznie, z asystentem AI $40–60. Płatność 50/50: połowa na start, połowa po uruchomieniu.",
 faq_h:"Częste pytania",
 q1:"Czego potrzebują moi klienci?",a1:"Tylko Telegrama. Bot otwiera się z linku, nic nie trzeba instalować.",
 q2:"Czy mogę zmienić usługi i ceny po starcie?",a2:"Tak. Zmiany wprowadzamy my w ramach wsparcia.",
 q3:"Ile to kosztuje?",a3:"Bot podstawowy kosztuje od $150. Hosting i wsparcie: $20–40 miesięcznie. Bardziej złożone pakiety wyceniamy indywidualnie.",
 q4:"Od czego zacząć?",a4:"Wypróbuj demo i napisz do nas na Telegramie. Omówimy zadania i podamy cenę.",
-end_h:"Gotowy spróbować?",end_p:"Napisz na Telegramie o swoim lokalu, a podpowiemy, jaki bot będzie pasował.",end_btn:"Napisz na Telegramie",foot:"Boty Telegram dla biznesu"},
-en:{nav_demo:"Demo",nav_plans:"Plans",nav_faq:"FAQ",nav_about:"About",
+end_h:"Gotowy spróbować?",end_p:"Napisz na Telegramie o swoim lokalu, a podpowiemy, jaki bot będzie pasował.",end_btn:"Napisz na Telegramie",foot:"Boty Telegram i asystenci AI dla biznesu"},
+en:{nav_ai:"AI chat",ai_h:"AI assistant for your website and Telegram",ai_p:"It answers clients 24/7 in its own words, knows your services and prices, and sends requests to your Telegram. Try it yourself: this is a live AI, not a script.",ai1_t:"Case · demo",ai1_h:"AI receptionist for a beauty salon",ai1_p:"Lumi Beauty demo salon: the AI answers about prices, hours and specialists and books the client. This is how the chat will work on your site.",ai1_b:"Talk to the AI receptionist",ai2_t:"Live on this site",ai2_h:"WhyNot AI consultant",ai2_p:"Ask which bot fits your business and how much it costs. Answers in seconds, even at night.",ai2_b:"Ask the consultant",ai3_t:"What it does",ai3_h:"Your AI assistant",ai3_a:"Answers questions about services, prices, address and hours",ai3_b:"Speaks the client’s language: UA, RU, PL, EN",ai3_c:"Collects name and phone and sends the request to your Telegram",ai3_d:"Website chat, Telegram bot, or both",pl6_t:"New",pl6_h:"AI assistant",pl6_p:"from $400",pl6_a:"AI chat on your website or AI bot in Telegram",pl6_b:"Trained on your services and prices",pl6_c:"Collects requests and contacts 24/7",pl6_d:"Can be added to any bot",pl6_btn:"Try the demo",q5:"What is an AI assistant and how is it different from a regular bot?",a5:"A regular bot guides the client with buttons. An AI assistant understands questions in the client’s own words and replies like a real receptionist, based on your prices and rules. We set it up as a website chat or in Telegram, from $400. Support including AI usage: $40–60 per month.",
+nav_demo:"Demo",nav_plans:"Plans",nav_faq:"FAQ",nav_about:"About",
 h1:"A Telegram bot that books your clients while you work",
 sub:"A client picks a service, a specialist and a time in Telegram in under a minute. You get a notification, they get a reminder. No phone calls, no DM threads.",
 cta_demo:"Try the demo",cta_plans:"Plans and prices",f1:"bot runs on a server",f2:"basic bot from",f3:"to try the demo",
@@ -329,13 +350,13 @@ pl3_t:"For learning",pl3_h:"Online schools and infobusiness",pl3_a:"Auto funnel"
 pl4_t:"For big projects",pl4_h:"Enterprise",pl4_p:"from $600",pl4_a:"CRM integration (Bitrix24, KeyCRM)",pl4_b:"Stock sync (1C / Google)",pl4_c:"Multi-language",
 order:"Order",pl5_t:"For chains",pl5_h:"Network",pl5_p:"from $1,200",pl5_a:"Several locations in one bot",pl5_b:"Shared notifications and records",pl5_c:"Priced by number of locations",
 ab_h:"How we work",ab_p:"No surprises: you know what, when and how much before we start.",ab1_h:"Demo first",ab1_p:"You try the bot and see how it works before any payment.",ab2_h:"50/50 payment",ab2_p:"Half at the start, half after launch.",ab3_h:"Support after launch",ab3_p:"$20–40 per month: hosting, edits to texts, prices and schedule.",ab4_h:"Talk directly",ab4_p:"WhyNot Agency, Roman. Telegram: @Noybioyetttt.",
-pl_note:"Technical support and hosting: $20–40 per month. 50/50 payment: half at the start, half after launch.",
+pl_note:"Technical support and hosting: $20–40 per month, $40–60 with the AI assistant. 50/50 payment: half at the start, half after launch.",
 faq_h:"FAQ",
 q1:"What do my clients need?",a1:"Just Telegram. The bot opens from a link, nothing to install.",
 q2:"Can I change services and prices after launch?",a2:"Yes. We make the changes as part of support.",
 q3:"How much does it cost?",a3:"The basic bot starts at $150. Hosting and support: $20–40 per month. More complex plans are priced to the task.",
 q4:"Where do I start?",a4:"Try the demo and message us on Telegram. We’ll discuss your needs and give a price.",
-end_h:"Ready to try?",end_p:"Tell us about your business on Telegram and we’ll suggest which bot fits.",end_btn:"Message us on Telegram",foot:"Telegram bots for business"}
+end_h:"Ready to try?",end_p:"Tell us about your business on Telegram and we’ll suggest which bot fits.",end_btn:"Message us on Telegram",foot:"Telegram bots and AI assistants for business"}
 };
 var L="uk";
 try{var s=localStorage.getItem("wn_lang");if(s&&T[s])L=s;else{var n=(navigator.language||"").slice(0,2);if(T[n])L=n}}catch(e){var n2=(navigator.language||"").slice(0,2);if(T[n2])L=n2}
@@ -351,6 +372,7 @@ document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener
 apply();
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var n=a.hasAttribute("data-demo")?"Demo click":a.hasAttribute("data-contact")?"Contact click":null;if(n)try{plausible(n,{props:{page:"site"}})}catch(x){}});
 </script>
+<script src="ai-chat-widget.js" defer></script>
 
 </body>
 </html>
