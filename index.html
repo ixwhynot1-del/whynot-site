@@ -123,7 +123,7 @@ section.alt .card.feature,.card.feature{background:linear-gradient(160deg,var(--
 .step p{margin:0;color:var(--mute)}
 .step .n{width:38px;height:38px;border-radius:12px;background:var(--tint);color:var(--accent);display:grid;place-items:center;font:800 16px var(--display);margin-bottom:16px}
 /* plans */
-.price{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.price{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .plan{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px;min-width:0;box-shadow:var(--shadow)}
 .plan.top{border:2px solid var(--accent);background:linear-gradient(180deg,var(--tint),var(--panel) 45%)}
 .plan .tag{align-self:flex-start;font:600 12px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--accent);background:var(--tint);padding:4px 10px;border-radius:999px}
@@ -259,7 +259,7 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600}
       </div>
       <ul class="facts">
         <li><b>24/7</b><span data-i="f1"></span></li>
-        <li><b>$150</b><span data-i="f2"></span></li>
+        <li><b data-i="f2b"></b><span data-i="f2"></span></li>
         <li><b>1 min</b><span data-i="f3"></span></li>
       </ul>
     </div>
@@ -304,11 +304,9 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600}
     <p class="lead" data-i="pl_p"></p>
   </div>
   <div class="price">
-    <div class="plan top"><span class="tag" data-i="pl6_t"></span><h3 data-i="pl6_h"></h3><div class="p" data-i="pl6_p"></div><ul><li data-i="pl6_a"></li><li data-i="pl6_b"></li><li data-i="pl6_c"></li><li data-i="pl6_d"></li></ul><a class="btn pri" href="#ai" data-ai-open="whynot" data-i="pl6_btn"></a></div>
-    <div class="plan"><span class="tag" data-i="pl1_t"></span><h3 data-i="pl1_h"></h3><div class="p">$150</div><ul><li data-i="pl1_a"></li><li data-i="pl1_b"></li><li data-i="pl1_c"></li><li data-i="pl1_d"></li></ul><a class="btn sec" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
-    <div class="plan"><span class="tag" data-i="pl2_t"></span><h3 data-i="pl2_h"></h3><div class="p">$300–450</div><ul><li data-i="pl2_a"></li><li data-i="pl2_b"></li><li data-i="pl2_c"></li><li data-i="pl2_d"></li></ul><a class="btn sec" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
-    <div class="plan"><span class="tag" data-i="pl3_t"></span><h3 data-i="pl3_h"></h3><div class="p">$250–400</div><ul><li data-i="pl3_a"></li><li data-i="pl3_b"></li><li data-i="pl3_c"></li><li data-i="pl3_d"></li></ul><a class="btn sec" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
-    <div class="plan"><span class="tag" data-i="pl4_t"></span><h3 data-i="pl4_h"></h3><div class="p" data-i="pl4_p"></div><ul><li data-i="pl4_a"></li><li data-i="pl4_b"></li><li data-i="pl4_c"></li></ul><a class="btn sec" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
+    <div class="plan top"><span class="tag" data-i="pl1_t"></span><h3 data-i="pl1_h"></h3><div class="p" data-i="pl1_p"></div><ul><li data-i="pl1_a"></li><li data-i="pl1_b"></li><li data-i="pl1_c"></li><li data-i="pl1_d"></li></ul><a class="btn pri" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
+    <div class="plan"><span class="tag" data-i="pl6_t"></span><h3 data-i="pl6_h"></h3><div class="p" data-i="pl6_p"></div><ul><li data-i="pl6_a"></li><li data-i="pl6_b"></li><li data-i="pl6_c"></li><li data-i="pl6_d"></li></ul><a class="btn sec" href="#ai" data-ai-open="whynot" data-i="pl6_btn"></a></div>
+    <div class="plan"><span class="tag" data-i="pl2_t"></span><h3 data-i="pl2_h"></h3><div class="p" data-i="pl2_p"></div><ul><li data-i="pl2_a"></li><li data-i="pl2_b"></li><li data-i="pl2_c"></li><li data-i="pl2_d"></li></ul><a class="btn sec" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
     <div class="plan"><span class="tag" data-i="pl5_t"></span><h3 data-i="pl5_h"></h3><div class="p" data-i="pl5_p"></div><ul><li data-i="pl5_a"></li><li data-i="pl5_b"></li><li data-i="pl5_c"></li></ul><a class="btn sec" data-contact="" target="_blank" rel="noopener" data-i="order"></a></div>
   </div>
   <p class="note" data-i="pl_note"></p>
@@ -513,6 +511,97 @@ x_n_h:"New request in Telegram",x_n_p:"Anna · manicure · tomorrow after 4 pm",
 x_ai_k:"Our main focus",x_bots_k:"Telegram booking bots"}
 };
 for(var k in X){for(var j in X[k])T[k][j]=X[k][j]}
+var Y={
+uk:{x_kicker:"Для студій, шкіл і сервісів із записом",x_f2b:"$400",x_f2:"запуск під ключ",x_f1:"відповідає навіть уночі",
+x_bots_k:"Головне: онлайн-адміністратор",
+h1:"Онлайн-адміністратор у Telegram, який записує на пробне навіть уночі",
+sub:"Батьки й клієнти пишуть увечері, коли адміністратор уже не відповідає. Бот відповідає про напрямки, вік, розклад і ціни та записує на пробне заняття. Адміністратор отримує готову заявку.",
+f2b:"$400",f2:"запуск під ключ",
+d5_h:"Студія чи школа?",d5_p:"Зробимо демо з вашим розкладом і цінами за день, безкоштовно.",
+how_p:"Три кроки, і платите тільки після запуску.",
+s1_h:"Демо на ваших цінах",s1_p:"За день робимо демо з вашими напрямками, розкладом і цінами. Безкоштовно й без зобов'язань.",
+s2_h:"Тестовий запуск за 5 днів",s2_p:"Ви перевіряєте бота на реальних клієнтах, ми правимо все, що треба.",
+s3_h:"Оплата після запуску",s3_p:"Платите, коли переконались, що все працює. Далі підтримка: хостинг, правки цін і розкладу.",
+pl_h:"Ціни",pl_p:"Ціни фіксовані й однакові для всіх. Спершу демо, оплата тільки після запуску.",
+pl1_t:"Головне",pl1_h:"Онлайн-адміністратор у Telegram",pl1_p:"$400",pl1_a:"Відповіді про напрямки, вік, розклад і ціни",pl1_b:"Запис на пробне 24/7",pl1_c:"Готова заявка адміністратору в Telegram",pl1_d:"Підтримка $30 на місяць",
+pl6_t:"Розумніший",pl6_h:"ІІ-асистент",pl6_p:"$400",pl6_a:"ІІ-чат на сайті або ІІ-бот у Telegram",pl6_b:"Відповідає своїми словами на будь-які питання",pl6_c:"Знає ваші послуги, ціни й правила",pl6_d:"Підтримка з оплатою ІІ $40–60 на місяць",
+pl2_t:"Немає сайту",pl2_h:"Сайт-візитка + ІІ-асистент",pl2_p:"$600",pl2_a:"Сайт під ключ: послуги, ціни, контакти",pl2_b:"ІІ-асистент на сайті",pl2_c:"Заявки вам у Telegram",pl2_d:"Підтримка з оплатою ІІ $40–60 на місяць",
+pl5_t:"Для мереж",pl5_h:"Кілька локацій",pl5_p:"пілот від $600",pl5_a:"Пілот на 2–3 локаціях",pl5_b:"Єдині заявки й розклад",pl5_c:"Суму рахуємо під кількість точок",
+ab2_h:"Оплата після запуску",ab2_p:"Спершу демо й тестовий режим, оплата тільки коли все працює.",
+ab3_p:"$30 на місяць за бота, $40–60 за ІІ-асистента: хостинг, правки текстів, цін і розкладу.",
+pl_note:"Підтримка: $30 на місяць за бота, $40–60 за ІІ-асистента (входить оплата ІІ). Оплата за запуск тільки після запуску. Знижок немає, ціни однакові для всіх.",
+a3:"Онлайн-адміністратор у Telegram: $400 за запуск і $30 на місяць. ІІ-асистент: $400 і $40–60 на місяць. Сайт з ІІ-асистентом: $600. Оплачуєте тільки після запуску.",
+a4:"Напишіть нам у Telegram. За день зробимо демо з вашим розкладом і цінами, безкоштовно.",
+a5:"Звичайний бот веде клієнта кнопками. ІІ-асистент розуміє питання своїми словами й відповідає як живий адміністратор, спираючись на ваші ціни й правила. Ставимо його чатом на сайт або в Telegram: $400 за запуск, підтримка з оплатою ІІ $40–60 на місяць.",
+end_p:"Напишіть у Telegram, розкажіть про вашу студію чи школу, і за день ми покажемо демо з вашими цінами."},
+ru:{x_kicker:"Для студий, школ и сервисов с записью",x_f2b:"$400",x_f2:"запуск под ключ",x_f1:"отвечает даже ночью",
+x_bots_k:"Главное: онлайн-администратор",
+h1:"Онлайн-администратор в Telegram, который записывает на пробное даже ночью",
+sub:"Родители и клиенты пишут вечером, когда администратор уже не отвечает. Бот отвечает про направления, возраст, расписание и цены и записывает на пробное занятие. Администратор получает готовую заявку.",
+f2b:"$400",f2:"запуск под ключ",
+d5_h:"Студия или школа?",d5_p:"Сделаем демо с вашим расписанием и ценами за день, бесплатно.",
+how_p:"Три шага, и платите только после запуска.",
+s1_h:"Демо на ваших ценах",s1_p:"За день делаем демо с вашими направлениями, расписанием и ценами. Бесплатно и без обязательств.",
+s2_h:"Тестовый запуск за 5 дней",s2_p:"Вы проверяете бота на реальных клиентах, мы правим всё, что нужно.",
+s3_h:"Оплата после запуска",s3_p:"Платите, когда убедились, что всё работает. Дальше поддержка: хостинг, правки цен и расписания.",
+pl_h:"Цены",pl_p:"Цены фиксированные и одинаковые для всех. Сначала демо, оплата только после запуска.",
+pl1_t:"Главное",pl1_h:"Онлайн-администратор в Telegram",pl1_p:"$400",pl1_a:"Ответы про направления, возраст, расписание и цены",pl1_b:"Запись на пробное 24/7",pl1_c:"Готовая заявка администратору в Telegram",pl1_d:"Поддержка $30 в месяц",
+pl6_t:"Умнее",pl6_h:"ИИ-ассистент",pl6_p:"$400",pl6_a:"ИИ-чат на сайте или ИИ-бот в Telegram",pl6_b:"Отвечает своими словами на любые вопросы",pl6_c:"Знает ваши услуги, цены и правила",pl6_d:"Поддержка с оплатой ИИ $40–60 в месяц",
+pl2_t:"Нет сайта",pl2_h:"Сайт-визитка + ИИ-ассистент",pl2_p:"$600",pl2_a:"Сайт под ключ: услуги, цены, контакты",pl2_b:"ИИ-ассистент на сайте",pl2_c:"Заявки вам в Telegram",pl2_d:"Поддержка с оплатой ИИ $40–60 в месяц",
+pl5_t:"Для сетей",pl5_h:"Несколько локаций",pl5_p:"пилот от $600",pl5_a:"Пилот на 2–3 локациях",pl5_b:"Единые заявки и расписание",pl5_c:"Сумму считаем под количество точек",
+ab2_h:"Оплата после запуска",ab2_p:"Сначала демо и тестовый режим, оплата только когда всё работает.",
+ab3_p:"$30 в месяц за бота, $40–60 за ИИ-ассистента: хостинг, правки текстов, цен и расписания.",
+pl_note:"Поддержка: $30 в месяц за бота, $40–60 за ИИ-ассистента (входит оплата ИИ). Оплата за запуск только после запуска. Скидок нет, цены одинаковые для всех.",
+a3:"Онлайн-администратор в Telegram: $400 за запуск и $30 в месяц. ИИ-ассистент: $400 и $40–60 в месяц. Сайт с ИИ-ассистентом: $600. Оплачиваете только после запуска.",
+a4:"Напишите нам в Telegram. За день сделаем демо с вашим расписанием и ценами, бесплатно.",
+a5:"Обычный бот ведёт клиента кнопками. ИИ-ассистент понимает вопрос своими словами и отвечает как живой администратор, опираясь на ваши цены и правила. Ставим его чатом на сайт или в Telegram: $400 за запуск, поддержка с оплатой ИИ $40–60 в месяц.",
+end_p:"Напишите в Telegram, расскажите о вашей студии или школе, и за день мы покажем демо с вашими ценами."},
+pl:{x_kicker:"Dla studiów, szkół i usług z zapisami",x_f2b:"$400",x_f2:"wdrożenie pod klucz",x_f1:"odpowiada nawet w nocy",
+x_bots_k:"Najważniejsze: recepcja online",
+h1:"Recepcja online w Telegramie, która zapisuje na zajęcia próbne nawet w nocy",
+sub:"Rodzice i klienci piszą wieczorem, gdy recepcja już nie odpowiada. Bot odpowiada o zajęciach, wieku, grafiku i cenach oraz zapisuje na zajęcia próbne. Administrator dostaje gotowe zgłoszenie.",
+f2b:"$400",f2:"wdrożenie pod klucz",
+d5_h:"Studio lub szkoła?",d5_p:"W jeden dzień zrobimy demo z Twoim grafikiem i cenami, za darmo.",
+how_p:"Trzy kroki, a płacisz dopiero po uruchomieniu.",
+s1_h:"Demo na Twoich cenach",s1_p:"W jeden dzień robimy demo z Twoimi zajęciami, grafikiem i cenami. Za darmo i bez zobowiązań.",
+s2_h:"Testowe uruchomienie w 5 dni",s2_p:"Sprawdzasz bota na prawdziwych klientach, a my poprawiamy, co trzeba.",
+s3_h:"Płatność po uruchomieniu",s3_p:"Płacisz, gdy widzisz, że wszystko działa. Dalej wsparcie: hosting, zmiany cen i grafiku.",
+pl_h:"Ceny",pl_p:"Ceny stałe i takie same dla wszystkich. Najpierw demo, płatność dopiero po uruchomieniu.",
+pl1_t:"Najważniejsze",pl1_h:"Recepcja online w Telegramie",pl1_p:"$400",pl1_a:"Odpowiedzi o zajęciach, wieku, grafiku i cenach",pl1_b:"Zapisy na zajęcia próbne 24/7",pl1_c:"Gotowe zgłoszenie dla administratora w Telegramie",pl1_d:"Wsparcie $30 miesięcznie",
+pl6_t:"Mądrzejszy",pl6_h:"Asystent AI",pl6_p:"$400",pl6_a:"Czat AI na stronie lub bot AI w Telegramie",pl6_b:"Odpowiada własnymi słowami na każde pytanie",pl6_c:"Zna Twoje usługi, ceny i zasady",pl6_d:"Wsparcie z opłatą AI $40–60 miesięcznie",
+pl2_t:"Brak strony",pl2_h:"Strona-wizytówka + asystent AI",pl2_p:"$600",pl2_a:"Strona pod klucz: usługi, ceny, kontakt",pl2_b:"Asystent AI na stronie",pl2_c:"Zgłoszenia do Ciebie w Telegramie",pl2_d:"Wsparcie z opłatą AI $40–60 miesięcznie",
+pl5_t:"Dla sieci",pl5_h:"Kilka lokalizacji",pl5_p:"pilotaż od $600",pl5_a:"Pilotaż w 2–3 lokalizacjach",pl5_b:"Wspólne zgłoszenia i grafik",pl5_c:"Kwota zależy od liczby punktów",
+ab2_h:"Płatność po uruchomieniu",ab2_p:"Najpierw demo i tryb testowy, płatność dopiero, gdy wszystko działa.",
+ab3_p:"$30 miesięcznie za bota, $40–60 za asystenta AI: hosting, zmiany tekstów, cen i grafiku.",
+pl_note:"Wsparcie: $30 miesięcznie za bota, $40–60 za asystenta AI (z opłatą AI). Za wdrożenie płacisz dopiero po uruchomieniu. Bez rabatów, ceny są takie same dla wszystkich.",
+a3:"Recepcja online w Telegramie: $400 za wdrożenie i $30 miesięcznie. Asystent AI: $400 i $40–60 miesięcznie. Strona z asystentem AI: $600. Płacisz dopiero po uruchomieniu.",
+a4:"Napisz do nas na Telegramie. W jeden dzień zrobimy demo z Twoim grafikiem i cenami, za darmo.",
+a5:"Zwykły bot prowadzi klienta przyciskami. Asystent AI rozumie pytanie zadane własnymi słowami i odpowiada jak prawdziwa recepcja, opierając się na Twoich cenach i zasadach. Instalujemy go jako czat na stronie lub w Telegramie: $400 za wdrożenie, wsparcie z opłatą AI $40–60 miesięcznie.",
+end_p:"Napisz na Telegramie, opowiedz o swoim studiu lub szkole, a w jeden dzień pokażemy demo z Twoimi cenami."},
+en:{x_kicker:"For studios, schools and booking-based services",x_f2b:"$400",x_f2:"turnkey launch",x_f1:"answers even at night",
+x_bots_k:"Main product: online receptionist",
+h1:"An online receptionist in Telegram that books trial lessons even at night",
+sub:"Parents and clients write in the evening when the admin no longer replies. The bot answers about classes, ages, schedule and prices and books a trial lesson. The admin gets a ready request.",
+f2b:"$400",f2:"turnkey launch",
+d5_h:"A studio or a school?",d5_p:"We'll build a demo with your schedule and prices in a day, for free.",
+how_p:"Three steps, and you pay only after launch.",
+s1_h:"Demo on your prices",s1_p:"In a day we build a demo with your classes, schedule and prices. Free and with no obligation.",
+s2_h:"Test launch in 5 days",s2_p:"You test the bot on real clients, and we adjust whatever is needed.",
+s3_h:"Pay after launch",s3_p:"You pay once you see it works. Then support: hosting, price and schedule changes.",
+pl_h:"Prices",pl_p:"Fixed prices, the same for everyone. Demo first, payment only after launch.",
+pl1_t:"Main",pl1_h:"Online receptionist in Telegram",pl1_p:"$400",pl1_a:"Answers about classes, ages, schedule and prices",pl1_b:"Trial lesson booking 24/7",pl1_c:"Ready request to the admin in Telegram",pl1_d:"Support $30 per month",
+pl6_t:"Smarter",pl6_h:"AI assistant",pl6_p:"$400",pl6_a:"AI chat on your website or AI bot in Telegram",pl6_b:"Answers any question in its own words",pl6_c:"Knows your services, prices and rules",pl6_d:"Support incl. AI usage $40–60 per month",
+pl2_t:"No website",pl2_h:"Business-card site + AI assistant",pl2_p:"$600",pl2_a:"Turnkey site: services, prices, contacts",pl2_b:"AI assistant on the site",pl2_c:"Requests sent to you in Telegram",pl2_d:"Support incl. AI usage $40–60 per month",
+pl5_t:"For chains",pl5_h:"Several locations",pl5_p:"pilot from $600",pl5_a:"Pilot at 2–3 locations",pl5_b:"Shared requests and schedule",pl5_c:"Priced by number of locations",
+ab2_h:"Pay after launch",ab2_p:"Demo and test mode first, payment only when everything works.",
+ab3_p:"$30 per month for the bot, $40–60 for the AI assistant: hosting, changes to texts, prices and schedule.",
+pl_note:"Support: $30 per month for the bot, $40–60 for the AI assistant (AI usage included). You pay for the launch only after launch. No discounts, the same prices for everyone.",
+a3:"Online receptionist in Telegram: $400 for the launch and $30 per month. AI assistant: $400 and $40–60 per month. Site with AI assistant: $600. You pay only after launch.",
+a4:"Message us on Telegram. In a day we'll build a demo with your schedule and prices, for free.",
+a5:"A regular bot guides the client with buttons. An AI assistant understands questions in natural language and answers like a real receptionist, based on your prices and rules. We install it as a website chat or in Telegram: $400 for the launch, support incl. AI usage $40–60 per month.",
+end_p:"Message us on Telegram, tell us about your studio or school, and in a day we'll show you a demo with your prices."}
+};
+for(var k in Y){for(var j in Y[k])T[k][j]=Y[k][j]}
 var L="uk";
 try{var s=localStorage.getItem("wn_lang");if(s&&T[s])L=s;else{var n=(navigator.language||"").slice(0,2);if(T[n])L=n}}catch(e){var n2=(navigator.language||"").slice(0,2);if(T[n2])L=n2}
 function apply(){
