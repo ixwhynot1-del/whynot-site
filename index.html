@@ -218,6 +218,10 @@ details p{padding:0 56px 24px 0;color:var(--mute)}
 .cta .ctas{flex-direction:column;align-items:stretch;justify-self:end;width:100%;max-width:300px;position:relative;z-index:1}
 .cta .btn.sec{color:#fff;border-color:rgba(255,255,255,.28)}
 .cta .btn.sec:hover{border-color:#fff}
+.cts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 32px;margin:8px 0 0;padding:28px 0 0;list-style:none;border-top:1px solid rgba(255,255,255,.12);position:relative;z-index:1}
+.cts a{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:#fff;text-decoration:none;font:500 17px var(--display);letter-spacing:-.01em;transition:color .2s}
+.cts a:hover{color:#FF9A6B}
+.cts .ic{width:20px;height:20px;color:#FF9A6B}
 footer{padding:32px 0 112px;color:var(--mute);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line)}
 footer a{color:var(--ink);text-decoration:none;font-weight:500}
 footer a:hover{color:var(--accent)}
@@ -408,6 +412,9 @@ h1.split.in .w>span{transform:none}
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
   <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.8-.4-.4-2.8z"/></symbol>
   <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 3 10.5l6.5 2.5L12 20l9-17z"/><path d="M9.5 13 21 3"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
 </svg>
 
@@ -646,8 +653,13 @@ h1.split.in .w>span{transform:none}
     <a class="btn pri" data-contact="" target="_blank" rel="noopener"><span data-i="end_btn"></span><svg class="ic"><use href="#i-arrow"/></svg></a>
     <button class="btn sec" type="button" data-ai-open="whynot" data-i="ai2_b"></button>
   </div>
+  <ul class="cts">
+    <li><a href="tel:+380504015801"><svg class="ic"><use href="#i-phone"/></svg>+380 50 401 58 01</a></li>
+    <li><a href="https://t.me/Noybioyetttt" target="_blank" rel="noopener"><svg class="ic"><use href="#i-send"/></svg>@Noybioyetttt</a></li>
+    <li><a href="https://instagram.com/noybioyet" target="_blank" rel="noopener"><svg class="ic"><use href="#i-insta"/></svg>@noybioyet</a></li>
+  </ul>
 </div>
-<footer><span>© WhyNot Agency</span><span><a href="https://t.me/Noybioyetttt" target="_blank" rel="noopener">Telegram</a> &nbsp;·&nbsp; <a href="https://instagram.com/noybioyet" target="_blank" rel="noopener">Instagram</a></span><span data-i="foot"></span></footer>
+<footer><span>© WhyNot Agency</span><span><a href="https://t.me/Noybioyetttt" target="_blank" rel="noopener">Telegram</a> &nbsp;·&nbsp; <a href="https://instagram.com/noybioyet" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="tel:+380504015801">+380 50 401 58 01</a></span><span data-i="foot"></span></footer>
 </div>
 </main>
 
@@ -677,7 +689,7 @@ pl2_t:"Для продажів",pl2_h:"Просунутий",pl2_a:"Катало
 pl3_t:"Для навчання",pl3_h:"Онлайн-школи та інфобізнес",pl3_a:"Автоворонка",pl3_b:"Видача уроків",pl3_c:"Перевірка ДЗ і тестів",pl3_d:"Закриті канали за підпискою",
 pl4_t:"Для великих задач",pl4_h:"Enterprise",pl4_p:"від $600",pl4_a:"Інтеграція з CRM (Bitrix24, KeyCRM)",pl4_b:"Синхронізація залишків (1С / Google)",pl4_c:"Багатомовність",
 order:"Замовити",pl5_t:"Для мереж",pl5_h:"Мережа",pl5_p:"від $1 200",pl5_a:"Кілька локацій в одному боті",pl5_b:"Єдині сповіщення й облік",pl5_c:"Розрахунок під кількість точок",
-ab_h:"Як ми працюємо",ab_p:"Без сюрпризів: що, коли й за скільки, ви знаєте до початку.",ab1_h:"Спочатку демо",ab1_p:"Ви пробуєте бота й бачите, як він працює, до будь-якої оплати.",ab2_h:"Оплата 50/50",ab2_p:"Половина на старті, друга половина після запуску.",ab3_h:"Підтримка після запуску",ab3_p:"$20–40 на місяць: хостинг, правки текстів, цін і розкладу.",ab4_h:"Пишете напряму",ab4_p:"WhyNot Agency, Роман. Telegram: @Noybioyetttt.",
+ab_h:"Як ми працюємо",ab_p:"Без сюрпризів: що, коли й за скільки, ви знаєте до початку.",ab1_h:"Спочатку демо",ab1_p:"Ви пробуєте бота й бачите, як він працює, до будь-якої оплати.",ab2_h:"Оплата 50/50",ab2_p:"Половина на старті, друга половина після запуску.",ab3_h:"Підтримка після запуску",ab3_p:"$20–40 на місяць: хостинг, правки текстів, цін і розкладу.",ab4_h:"Пишете напряму",ab4_p:"WhyNot Agency, Роман. Telegram @Noybioyetttt, телефон +380 50 401 58 01, Instagram @noybioyet.",
 pl_note:"Технічна підтримка та хостинг: $20–40 на місяць, з ІІ-асистентом $40–60. Оплата 50/50: половина на старті, половина після запуску.",
 faq_h:"Часті питання",
 q1:"Що потрібно моїм клієнтам?",a1:"Лише Telegram. Бот відкривається за посиланням, установлювати нічого не треба.",
@@ -707,7 +719,7 @@ pl2_t:"Для продаж",pl2_h:"Продвинутый",pl2_a:"Каталог
 pl3_t:"Для обучения",pl3_h:"Онлайн-школы и инфобизнес",pl3_a:"Автоворонка",pl3_b:"Выдача уроков",pl3_c:"Проверка ДЗ и тестов",pl3_d:"Закрытые каналы по подписке",
 pl4_t:"Для крупных задач",pl4_h:"Enterprise",pl4_p:"от $600",pl4_a:"Интеграция с CRM (Bitrix24, KeyCRM)",pl4_b:"Синхронизация остатков (1С / Google)",pl4_c:"Многоязычность",
 order:"Заказать",pl5_t:"Для сетей",pl5_h:"Сеть",pl5_p:"от $1 200",pl5_a:"Несколько локаций в одном боте",pl5_b:"Единые уведомления и учёт",pl5_c:"Расчёт под количество точек",
-ab_h:"Как мы работаем",ab_p:"Без сюрпризов: что, когда и за сколько, вы знаете до начала.",ab1_h:"Сначала демо",ab1_p:"Вы пробуете бота и видите, как он работает, до любой оплаты.",ab2_h:"Оплата 50/50",ab2_p:"Половина на старте, вторая половина после запуска.",ab3_h:"Поддержка после запуска",ab3_p:"$20–40 в месяц: хостинг, правки текстов, цен и расписания.",ab4_h:"Пишете напрямую",ab4_p:"WhyNot Agency, Роман. Telegram: @Noybioyetttt.",
+ab_h:"Как мы работаем",ab_p:"Без сюрпризов: что, когда и за сколько, вы знаете до начала.",ab1_h:"Сначала демо",ab1_p:"Вы пробуете бота и видите, как он работает, до любой оплаты.",ab2_h:"Оплата 50/50",ab2_p:"Половина на старте, вторая половина после запуска.",ab3_h:"Поддержка после запуска",ab3_p:"$20–40 в месяц: хостинг, правки текстов, цен и расписания.",ab4_h:"Пишете напрямую",ab4_p:"WhyNot Agency, Роман. Telegram @Noybioyetttt, телефон +380 50 401 58 01, Instagram @noybioyet.",
 pl_note:"Техническая поддержка и хостинг: $20–40 в месяц, с ИИ-ассистентом $40–60. Оплата 50/50: половина на старте, половина после запуска.",
 faq_h:"Частые вопросы",
 q1:"Что нужно моим клиентам?",a1:"Только Telegram. Бот открывается по ссылке, ничего устанавливать не нужно.",
@@ -737,7 +749,7 @@ pl2_t:"Do sprzedaży",pl2_h:"Zaawansowany",pl2_a:"Katalog produktów ze zdjęcia
 pl3_t:"Do nauki",pl3_h:"Szkoły online i infobiznes",pl3_a:"Automatyczny lejek",pl3_b:"Udostępnianie lekcji",pl3_c:"Sprawdzanie prac i testów",pl3_d:"Zamknięte kanały za subskrypcję",
 pl4_t:"Duże projekty",pl4_h:"Enterprise",pl4_p:"od $600",pl4_a:"Integracja z CRM (Bitrix24, KeyCRM)",pl4_b:"Synchronizacja stanów (1C / Google)",pl4_c:"Wielojęzyczność",
 order:"Zamów",pl5_t:"Dla sieci",pl5_h:"Sieć",pl5_p:"od $1 200",pl5_a:"Kilka lokalizacji w jednym bocie",pl5_b:"Wspólne powiadomienia i ewidencja",pl5_c:"Wycena zależna od liczby punktów",
-ab_h:"Jak pracujemy",ab_p:"Bez niespodzianek: co, kiedy i za ile, wiesz przed startem.",ab1_h:"Najpierw demo",ab1_p:"Testujesz bota i widzisz, jak działa, przed jakąkolwiek płatnością.",ab2_h:"Płatność 50/50",ab2_p:"Połowa na start, druga połowa po uruchomieniu.",ab3_h:"Wsparcie po starcie",ab3_p:"$20–40 miesięcznie: hosting, zmiany tekstów, cen i grafiku.",ab4_h:"Piszesz bezpośrednio",ab4_p:"WhyNot Agency, Roman. Telegram: @Noybioyetttt.",
+ab_h:"Jak pracujemy",ab_p:"Bez niespodzianek: co, kiedy i za ile, wiesz przed startem.",ab1_h:"Najpierw demo",ab1_p:"Testujesz bota i widzisz, jak działa, przed jakąkolwiek płatnością.",ab2_h:"Płatność 50/50",ab2_p:"Połowa na start, druga połowa po uruchomieniu.",ab3_h:"Wsparcie po starcie",ab3_p:"$20–40 miesięcznie: hosting, zmiany tekstów, cen i grafiku.",ab4_h:"Piszesz bezpośrednio",ab4_p:"WhyNot Agency, Roman. Telegram @Noybioyetttt, tel. +380 50 401 58 01, Instagram @noybioyet.",
 pl_note:"Wsparcie techniczne i hosting: $20–40 miesięcznie, z asystentem AI $40–60. Płatność 50/50: połowa na start, połowa po uruchomieniu.",
 faq_h:"Częste pytania",
 q1:"Czego potrzebują moi klienci?",a1:"Tylko Telegrama. Bot otwiera się z linku, nic nie trzeba instalować.",
@@ -767,7 +779,7 @@ pl2_t:"For sales",pl2_h:"Advanced",pl2_a:"Product catalogue with photos",pl2_b:"
 pl3_t:"For learning",pl3_h:"Online schools and infobusiness",pl3_a:"Auto funnel",pl3_b:"Lesson delivery",pl3_c:"Homework and test checks",pl3_d:"Private channels by subscription",
 pl4_t:"For big projects",pl4_h:"Enterprise",pl4_p:"from $600",pl4_a:"CRM integration (Bitrix24, KeyCRM)",pl4_b:"Stock sync (1C / Google)",pl4_c:"Multi-language",
 order:"Order",pl5_t:"For chains",pl5_h:"Network",pl5_p:"from $1,200",pl5_a:"Several locations in one bot",pl5_b:"Shared notifications and records",pl5_c:"Priced by number of locations",
-ab_h:"How we work",ab_p:"No surprises: you know what, when and how much before we start.",ab1_h:"Demo first",ab1_p:"You try the bot and see how it works before any payment.",ab2_h:"50/50 payment",ab2_p:"Half at the start, half after launch.",ab3_h:"Support after launch",ab3_p:"$20–40 per month: hosting, edits to texts, prices and schedule.",ab4_h:"Talk directly",ab4_p:"WhyNot Agency, Roman. Telegram: @Noybioyetttt.",
+ab_h:"How we work",ab_p:"No surprises: you know what, when and how much before we start.",ab1_h:"Demo first",ab1_p:"You try the bot and see how it works before any payment.",ab2_h:"50/50 payment",ab2_p:"Half at the start, half after launch.",ab3_h:"Support after launch",ab3_p:"$20–40 per month: hosting, edits to texts, prices and schedule.",ab4_h:"Talk directly",ab4_p:"WhyNot Agency, Roman. Telegram @Noybioyetttt, tel. +380 50 401 58 01, Instagram @noybioyet.",
 pl_note:"Technical support and hosting: $20–40 per month, $40–60 with the AI assistant. 50/50 payment: half at the start, half after launch.",
 faq_h:"FAQ",
 q1:"What do my clients need?",a1:"Just Telegram. The bot opens from a link, nothing to install.",
