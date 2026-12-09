@@ -17,6 +17,7 @@
   var UI = {
     uk: { open: "Запитати ІІ", ph: "Напишіть повідомлення…", send: "Надіслати", close: "Закрити", typing: "друкує…",
       wake: "ІІ прокидається, кілька секунд…", note: "Відповідає ІІ · може помилятися", lead: "✅ Заявку передано (демо)",
+      want: {"strip": "Демо від WhyNot · Хочете такого собі?", "promo": "Це демо від WhyNot Agency 👋 Хочете такого ІІ-адміністратора для свого бізнесу? Він відповідає клієнтам 24/7 і передає заявки вам у Telegram.", "yes": "Хочу такого", "formH": "Залиште контакт, і Роман з WhyNot напише вам та покаже, як це працюватиме саме у вашому бізнесі. Без зобов’язань.", "fBiz": "Ваш бізнес (салон, СТО, клініка…)", "fCt": "Телефон або @нік у Telegram", "fSend": "Надіслати", "fOk": "Дякуємо! Роман напише вам найближчим часом 🙌", "fBad": "Вкажіть телефон або нік у Telegram 🙂", "fErr": "Не вдалося надіслати. Напишіть Роману напряму:", "orTg": "або одразу в Telegram"},
       sw: { whynot: "Спробувати демо: ІІ-адміністратор салону", salon: "Повернутись до консультанта WhyNot" },
       whynot: { t: "ІІ-консультант WhyNot", s: "онлайн · відповідає за секунди",
         hi: "Привіт! Я ІІ-консультант WhyNot 👋 Підкажу, який бот підійде вашому бізнесу, і назву ціни. Що у вас за бізнес?",
@@ -26,6 +27,7 @@
         chips: ["Скільки коштує манікюр?", "Хочу на стрижку завтра", "Ви працюєте в неділю?"] } },
     ru: { open: "Спросить ИИ", ph: "Напишите сообщение…", send: "Отправить", close: "Закрыть", typing: "печатает…",
       wake: "ИИ просыпается, пару секунд…", note: "Отвечает ИИ · может ошибаться", lead: "✅ Заявка передана (демо)",
+      want: {"strip": "Демо от WhyNot · Хотите такого себе?", "promo": "Это демо от WhyNot Agency 👋 Хотите такого ИИ-администратора для своего бизнеса? Он отвечает клиентам 24/7 и передаёт заявки вам в Telegram.", "yes": "Хочу такого", "formH": "Оставьте контакт, и Роман из WhyNot напишет вам и покажет, как это будет работать именно в вашем бизнесе. Без обязательств.", "fBiz": "Ваш бизнес (салон, СТО, клиника…)", "fCt": "Телефон или @ник в Telegram", "fSend": "Отправить", "fOk": "Спасибо! Роман напишет вам в ближайшее время 🙌", "fBad": "Укажите телефон или ник в Telegram 🙂", "fErr": "Не получилось отправить. Напишите Роману напрямую:", "orTg": "или сразу в Telegram"},
       sw: { whynot: "Попробовать демо: ИИ-администратор салона", salon: "Вернуться к консультанту WhyNot" },
       whynot: { t: "ИИ-консультант WhyNot", s: "онлайн · отвечает за секунды",
         hi: "Привет! Я ИИ-консультант WhyNot 👋 Подскажу, какой бот подойдёт вашему бизнесу, и назову цены. Какой у вас бизнес?",
@@ -35,6 +37,7 @@
         chips: ["Сколько стоит маникюр?", "Хочу на стрижку завтра", "Вы работаете в воскресенье?"] } },
     pl: { open: "Zapytaj AI", ph: "Napisz wiadomość…", send: "Wyślij", close: "Zamknij", typing: "pisze…",
       wake: "AI się budzi, kilka sekund…", note: "Odpowiada AI · może się mylić", lead: "✅ Zgłoszenie przekazane (demo)",
+      want: {"strip": "Demo od WhyNot · Chcesz taki u siebie?", "promo": "To demo od WhyNot Agency 👋 Chcesz taką recepcję AI dla swojej firmy? Odpowiada klientom 24/7 i przekazuje zgłoszenia na Twój Telegram.", "yes": "Chcę taki", "formH": "Zostaw kontakt, a Roman z WhyNot napisze i pokaże, jak to zadziała w Twojej firmie. Bez zobowiązań.", "fBiz": "Twoja firma (salon, warsztat, klinika…)", "fCt": "Telefon lub @nick w Telegramie", "fSend": "Wyślij", "fOk": "Dziękujemy! Roman wkrótce się odezwie 🙌", "fBad": "Podaj telefon lub nick w Telegramie 🙂", "fErr": "Nie udało się wysłać. Napisz do Romana bezpośrednio:", "orTg": "albo od razu na Telegramie"},
       sw: { whynot: "Wypróbuj demo: AI-recepcja salonu", salon: "Wróć do konsultanta WhyNot" },
       whynot: { t: "Konsultant AI WhyNot", s: "online · odpowiada w kilka sekund",
         hi: "Cześć! Jestem konsultantem AI WhyNot 👋 Podpowiem, jaki bot pasuje do Twojej firmy, i podam ceny. Jaki masz biznes?",
@@ -44,6 +47,7 @@
         chips: ["Ile kosztuje manicure?", "Chcę się ostrzyc jutro", "Czy pracujecie w niedzielę?"] } },
     en: { open: "Ask AI", ph: "Type a message…", send: "Send", close: "Close", typing: "typing…",
       wake: "The AI is waking up, a few seconds…", note: "AI replies · may make mistakes", lead: "✅ Request sent (demo)",
+      want: {"strip": "Demo by WhyNot · Want one for you?", "promo": "This is a demo by WhyNot Agency 👋 Want an AI receptionist like this for your business? It answers clients 24/7 and sends requests to your Telegram.", "yes": "I want one", "formH": "Leave your contact and Roman from WhyNot will message you and show how it would work for your business. No strings attached.", "fBiz": "Your business (salon, garage, clinic…)", "fCt": "Phone or Telegram @username", "fSend": "Send", "fOk": "Thank you! Roman will message you soon 🙌", "fBad": "Please add a phone or Telegram username 🙂", "fErr": "Couldn’t send. Message Roman directly:", "orTg": "or right away on Telegram"},
       sw: { whynot: "Try the demo: AI receptionist for a salon", salon: "Back to the WhyNot consultant" },
       whynot: { t: "WhyNot AI consultant", s: "online · replies in seconds",
         hi: "Hi! I’m the WhyNot AI consultant 👋 I’ll suggest which bot fits your business and tell you the prices. What’s your business?",
@@ -107,6 +111,11 @@
     ".wnai-b.sys{align-self:center;background:transparent;color:var(--mute,#4B5E70);font-size:13px;padding:2px 8px}" +
     ".wnai-c{display:flex;gap:6px;flex-wrap:wrap}.wnai-c button{border:1.5px solid var(--accent,#0F6CB6);color:var(--accent,#0F6CB6);background:transparent;border-radius:12px;padding:7px 11px;font:600 13px var(--body,system-ui);cursor:pointer;min-height:36px}" +
     ".wnai-sw{display:block;width:100%;border:0;border-top:1px solid var(--line,#D3DEE6);background:var(--panel2,#E7EEF3);color:var(--accent,#0F6CB6);font:600 13px var(--body,system-ui);padding:10px;cursor:pointer;min-height:40px}" +
+    ".wnai-pr{display:none;width:100%;border:0;border-bottom:1px solid var(--line,#D3DEE6);background:#FFF4EC;color:#B4471A;font:600 12.5px var(--body,system-ui);padding:8px 12px;cursor:pointer;text-align:left}.wnai-pr.on{display:block}.wnai-pr:hover{background:#FFE9DA}" +
+    ".wnai-w{align-self:stretch;background:#FFF4EC;border:1px solid #F5C9A9;border-radius:14px;padding:11px 12px;display:flex;flex-direction:column;gap:8px;color:#3A2418;font-size:14px}.wnai-w p{margin:0}" +
+    ".wnai-w button{align-self:flex-start;border:0;border-radius:10px;background:#E8692B;color:#fff;font:600 14px var(--body,system-ui);padding:9px 14px;min-height:40px;cursor:pointer}.wnai-w button:disabled{opacity:.6}" +
+    ".wnai-w input{border:1px solid #F0BE9B;background:#fff;color:#1B1B1B;border-radius:10px;padding:0 11px;height:42px;font:inherit;font-size:16px;min-width:0}" +
+    ".wnai-w a{color:#B4471A;font-size:13px;font-weight:600}.wnai-w .e{color:#B42318;font-size:13px}" +
     ".wnai-f{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line,#D3DEE6);background:var(--panel,#fff)}" +
     ".wnai-f input{flex:1;min-width:0;border:1px solid var(--line,#D3DEE6);background:var(--bg,#F1F5F8);color:inherit;border-radius:12px;padding:0 12px;height:44px;font:inherit;font-size:16px}" +
     ".wnai-f button{border:0;border-radius:12px;background:var(--accent,#0F6CB6);color:var(--accent-ink,#fff);width:44px;height:44px;cursor:pointer;display:grid;place-items:center}" +
@@ -120,7 +129,7 @@
   var L = document.createElement("button"); L.className = "wnai-l"; L.type = "button";
   var P = document.createElement("div"); P.className = "wnai-p"; P.setAttribute("role", "dialog");
   L.style.bottom = BOTTOM + "px"; P.style.bottom = (BOTTOM + 64) + "px"; P.style.maxHeight = "calc(100vh - " + (BOTTOM + 80) + "px)";
-  P.innerHTML = '<div class="wnai-h"><div class="wnai-a">AI</div><div><b></b><small></small></div><button class="wnai-x" type="button">&times;</button></div>' +
+  P.innerHTML = '<div class="wnai-h"><div class="wnai-a">AI</div><div><b></b><small></small></div><button class="wnai-x" type="button">&times;</button></div><button class="wnai-pr" type="button"></button>' +
     '<div class="wnai-m" aria-live="polite"></div><button class="wnai-sw" type="button"></button>' +
     '<form class="wnai-f"><input type="text" maxlength="500" autocomplete="off"><button type="submit">' + SEND + '</button></form><div class="wnai-n"></div>';
   document.body.appendChild(L); document.body.appendChild(P);
@@ -128,6 +137,45 @@
   var box = $(".wnai-m"), inp = $("input"), btn = $(".wnai-f button");
 
   var bot = START, hist = { whynot: [], salon: [] }, busy = false, woke = false;
+  var want = 0;   // 0 — ничего, 1 — показали предложение, 2 — открыта форма, 3 — заявка отправлена
+
+  /* «Хочу такого асистента»: гость демо-салона становится лидом WhyNot (заявка Роману в Telegram с пометкой) */
+  function wantCard() {
+    var old = box.querySelector(".wnai-w"); if (old) old.remove();
+    if (bot !== "salon" || !want) return;
+    var w = UI[lang()].want, c = document.createElement("div"); c.className = "wnai-w";
+    var p = document.createElement("p"); c.appendChild(p);
+    if (want === 3) { p.textContent = w.fOk; }
+    else if (want === 1) {
+      p.textContent = w.promo;
+      var y = document.createElement("button"); y.type = "button"; y.textContent = w.yes;
+      y.onclick = function () { want = 2; track("AI chat want open"); wantCard(); var f = box.querySelector(".wnai-w input"); f && f.focus(); };
+      c.appendChild(y);
+    } else {
+      p.textContent = w.formH;
+      var biz = document.createElement("input"), ct = document.createElement("input"), s = document.createElement("button"), e = document.createElement("div"), a = document.createElement("a");
+      biz.placeholder = w.fBiz; biz.maxLength = 150; biz.setAttribute("aria-label", w.fBiz);
+      ct.placeholder = w.fCt; ct.maxLength = 100; ct.setAttribute("aria-label", w.fCt); ct.autocomplete = "tel";
+      s.type = "button"; s.textContent = w.fSend; e.className = "e";
+      a.href = TG; a.target = "_blank"; a.rel = "noopener"; a.textContent = w.orTg + " @Noybioyetttt";
+      var go = function () {
+        var v = ct.value.trim(); e.textContent = "";
+        if (v.replace(/[^\da-zа-яіїєґ@]/gi, "").length < 4) { e.textContent = w.fBad; ct.focus(); return; }
+        s.disabled = true;
+        fetch(API, { method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ want: 1, from: "salon", biz: biz.value.trim(), contact: v, msgs: hist.salon.filter(function (m) { return m.role === "user"; }).length }) })
+          .then(function (r) { return r.json().catch(function () { return {}; }); }).catch(function () { return {}; })
+          .then(function (j) {
+            if (j && j.ok) { want = 3; track("AI chat want sent"); wantCard(); paint(); }
+            else { s.disabled = false; e.textContent = w.fErr; a.textContent = "Telegram @Noybioyetttt"; }
+          });
+      };
+      s.onclick = go;
+      [biz, ct].forEach(function (i) { i.onkeydown = function (ev) { if (ev.key === "Enter") { ev.preventDefault(); i === biz ? ct.focus() : go(); } }; });
+      c.appendChild(biz); c.appendChild(ct); c.appendChild(s); c.appendChild(e); c.appendChild(a);
+    }
+    box.appendChild(c); box.scrollTop = box.scrollHeight;
+  }
 
   function bubble(cls, text) { var d = document.createElement("div"); d.className = "wnai-b " + cls; d.textContent = text; box.appendChild(d); box.scrollTop = box.scrollHeight; return d; }
   function chips(list) {
@@ -140,7 +188,8 @@
     L.innerHTML = '<span class="d"></span>' + ICON + '<span class="t">' + u.open + "</span>"; L.setAttribute("aria-label", u.open);
     $(".wnai-h b").textContent = p.t; $(".wnai-h small").textContent = p.s;
     $(".wnai-a").textContent = bot === "salon" ? "LB" : "AI"; $(".wnai-a").className = "wnai-a" + (bot === "salon" ? " s" : "");
-    $(".wnai-x").setAttribute("aria-label", u.close); $(".wnai-sw").textContent = u.sw[bot];
+    $(".wnai-x").setAttribute("aria-label", u.close);
+    $(".wnai-pr").textContent = u.want.strip + " →"; $(".wnai-pr").className = "wnai-pr" + (bot === "salon" && want !== 3 ? " on" : ""); $(".wnai-sw").textContent = u.sw[bot];
     inp.placeholder = u.ph; btn.setAttribute("aria-label", u.send); $(".wnai-n").textContent = u.note;
     P.setAttribute("aria-label", p.t);
   }
@@ -149,6 +198,7 @@
     bubble("bot", p.hi);
     hist[bot].forEach(function (m) { bubble(m.role === "user" ? "me" : "bot", m.content); });
     if (!hist[bot].length) chips(p.chips);
+    wantCard();
   }
   function wake() { if (woke) return; woke = true; try { fetch(ORIGIN_API + "/health", { mode: "no-cors" }).catch(function () { }); } catch (e) { } }
   function track(n) { try { window.plausible && plausible(n, { props: { bot: bot } }); } catch (e) { } }
@@ -168,7 +218,10 @@
         clearTimeout(slow); clearTimeout(to);
         var reply = j && j.reply ? j.reply : fallback(b0, text);
         hist[b0].push({ role: "assistant", content: reply });
-        if (bot === b0) { t.textContent = reply; if (j && j.lead) { bubble("sys", u.lead); track("AI chat lead"); } box.scrollTop = box.scrollHeight; }
+        if (bot === b0) { t.textContent = reply; if (j && j.lead) { bubble("sys", u.lead); track("AI chat lead"); }
+          if (b0 === "salon" && !want && hist.salon.length >= 4) { want = 1; track("AI chat want shown"); }
+          if (b0 === "salon" && want) wantCard();
+          box.scrollTop = box.scrollHeight; }
         busy = false; btn.disabled = false; if (P.classList.contains("on")) inp.focus();
       });
   }
@@ -182,6 +235,7 @@
 
   L.onclick = function () { P.classList.contains("on") ? close() : open(); };
   $(".wnai-x").onclick = close;
+  $(".wnai-pr").onclick = function () { if (want < 2) want = 2; track("AI chat want open"); wantCard(); var f = box.querySelector(".wnai-w input"); f && f.focus(); };
   $(".wnai-sw").onclick = function () { bot = bot === "salon" ? "whynot" : "salon"; paint(); render(); };
   $(".wnai-f").onsubmit = function (e) { e.preventDefault(); var v = inp.value; inp.value = ""; ask(v); };
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && P.classList.contains("on")) close(); });
