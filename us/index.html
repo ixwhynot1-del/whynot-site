@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WhyNot Agency · AI receptionist for your website</title>
+<meta name="description" content="WhyNot builds AI receptionists for local businesses: answers customers 24/7 on your website, knows your services and prices, offers free times and sends every request to you. From $600, pay after launch.">
+<meta property="og:title" content="WhyNot Agency · Your front desk, awake 24/7">
+<meta property="og:description" content="AI receptionist for your website. Free demo on your real prices, pay only after launch.">
+<meta name="theme-color" content="#F2F4F8">
+<link rel="alternate" hreflang="uk" href="https://ixwhynot1-del.github.io/whynot-site/">
+<link rel="alternate" hreflang="en" href="https://ixwhynot1-del.github.io/whynot-site/us/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Bright & bold: light grey paper, near-black ink, electric blue for actions, green + orange for energy. Always light. */
+:root{
+  --bg:#F2F4F8; --paper:#FFFFFF; --ink:#0B0D12; --ink2:#4B5160; --ink3:#8A90A0; --line:rgba(11,13,18,.09);
+  --blue:#1F4FFF; --blue2:#1640DB; --blue-soft:#E7EDFF; --green:#16C172; --green-soft:#DDF7EA; --orange:#FF5B2E; --orange-soft:#FFE6DD;
+  --r:24px; --ease:cubic-bezier(.2,.7,.2,1);
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}button,input,textarea{font-family:inherit}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:-.04em;line-height:1.02;text-wrap:balance}
+h3{letter-spacing:-.02em;line-height:1.15}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
+.ic{width:18px;height:18px;flex:none}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(242,244,248,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .3s}
+header.sc{box-shadow:0 1px 0 var(--line)}
+.hd{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px Manrope,sans-serif;letter-spacing:-.03em}
+.logo .mk{width:38px;height:38px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:18px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.12)}
+.logo i{font-style:normal;color:var(--blue)}
+nav{display:flex;gap:26px;margin-left:12px}
+nav a{text-decoration:none;font:600 15px Inter;color:var(--ink2)}
+nav a:hover{color:var(--ink)}
+.hd-r{margin-left:auto;display:flex;align-items:center;gap:10px}
+.loc{font:600 13px Inter;color:var(--ink2);border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:8px 12px;text-decoration:none;white-space:nowrap}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:12px;border:0;cursor:pointer;text-decoration:none;font:600 16px Inter;border-radius:99px;padding:9px 9px 9px 24px;transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s;white-space:nowrap}
+.btn .ar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:none;transition:transform .25s var(--ease)}
+.btn:hover .ar{transform:rotate(45deg)}
+.btn.p{background:var(--blue);color:#fff;box-shadow:0 14px 30px -12px var(--blue)}
+.btn.p:hover{background:var(--blue2)}
+.btn.p .ar{background:rgba(255,255,255,.2)}
+.btn.s{background:var(--paper);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+.btn.s .ar{background:var(--bg)}
+.btn.sm{font-size:14px;padding:6px 6px 6px 18px}.btn.sm .ar{width:30px;height:30px}
+.btn:active{transform:scale(.98)}
+
+.pill{display:inline-flex;align-items:center;gap:10px;font:700 12.5px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);background:var(--paper);border:1px solid var(--line);border-radius:99px;padding:7px 16px 7px 8px}
+.pill i{width:20px;height:20px;border-radius:50%;background:var(--green-soft);display:grid;place-items:center}
+.pill i::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+
+/* hero */
+.hero{padding:48px 0 64px}
+.hero-g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+h1{font-size:clamp(46px,5.1vw,76px);margin:24px 0 26px}
+h1 em{font-style:normal;color:var(--blue);text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:.09em;text-underline-offset:.13em;text-decoration-skip-ink:none}
+.sub{font-size:19px;color:var(--ink2);max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;list-style:none;font:500 15px Inter;color:var(--ink2)}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust svg{color:var(--green)}
+
+/* collage */
+.col{position:relative;height:600px}
+.c-site{position:absolute;right:0;top:20px;width:88%;height:430px;border-radius:28px;background:var(--paper);box-shadow:0 50px 90px -50px rgba(11,13,18,.45),0 0 0 1px var(--line);overflow:hidden}
+.c-bar{display:flex;align-items:center;gap:7px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.c-bar span{width:10px;height:10px;border-radius:50%;background:#E3E6EE}
+.c-bar b{margin-left:14px;flex:1;height:26px;border-radius:99px;background:var(--bg);font:500 12px/26px Inter;color:var(--ink3);padding-left:14px}
+.c-body{display:grid;grid-template-columns:1fr 1fr;height:calc(100% - 55px)}
+.c-page{padding:26px 22px;background:linear-gradient(160deg,#EAF0FF,#F6F8FC)}
+.c-page i{display:block;height:12px;border-radius:6px;background:rgba(11,13,18,.09);margin-bottom:10px}
+.c-page i.t{height:22px;width:80%;background:rgba(11,13,18,.16);margin-bottom:16px}
+.c-page i.b{width:46%;height:30px;border-radius:99px;background:var(--blue);margin-top:18px;opacity:.85}
+.c-chat{border-left:1px solid var(--line);display:flex;flex-direction:column;padding:14px;gap:8px;background:#FAFBFD}
+.c-ch{display:flex;align-items:center;gap:8px;font:700 12.5px Manrope;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.c-ch em{width:26px;height:26px;border-radius:9px;background:var(--blue);color:#fff;font-style:normal;display:grid;place-items:center;font-size:11px}
+.c-ch small{display:block;font:600 10.5px Inter;color:var(--green)}
+.b{max-width:90%;padding:8px 11px;border-radius:14px;font-size:12.5px;line-height:1.4;opacity:0;transform:translateY(6px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.b.on{opacity:1;transform:none}
+.b.u{align-self:flex-end;background:var(--blue);color:#fff;border-bottom-right-radius:4px}
+.b.a{align-self:flex-start;background:var(--paper);border:1px solid var(--line);border-bottom-left-radius:4px}
+.c-tag{position:absolute;left:4%;top:0;z-index:3;background:var(--green);color:#05351F;font:800 12px Inter;letter-spacing:.1em;text-transform:uppercase;padding:10px 16px;border-radius:99px;box-shadow:0 12px 24px -12px rgba(22,193,114,.9);transform:rotate(-3deg)}
+.c-lead{position:absolute;left:0;top:250px;z-index:3;width:250px;background:var(--ink);color:#fff;border-radius:20px;padding:14px 16px;box-shadow:0 30px 60px -30px rgba(11,13,18,.7);opacity:0;transform:translateY(14px) scale(.96);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.c-lead.on{opacity:1;transform:none}
+.c-lead strong{display:flex;align-items:center;gap:8px;font:700 13px Manrope;margin-bottom:6px}
+.c-lead strong span{width:22px;height:22px;border-radius:50%;background:#2AABEE;display:grid;place-items:center}
+.c-lead p{font-size:12.5px;line-height:1.55;opacity:.85}
+.c-steps{position:absolute;right:0;bottom:0;z-index:4;display:grid;grid-template-columns:repeat(3,150px);gap:10px}
+.cs{border-radius:20px;padding:14px 14px 16px;color:#fff;height:150px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 24px 40px -24px rgba(11,13,18,.5)}
+.cs small{font:700 11px Inter;opacity:.8}
+.cs b{display:block;font:800 17px/1.1 Manrope;letter-spacing:-.02em;margin-bottom:6px}
+.cs span{font-size:12px;line-height:1.35;opacity:.9}
+.cs.bl{background:var(--blue)}.cs.gr{background:var(--green)}.cs.or{background:var(--orange)}
+.cs:nth-child(2){transform:translateY(-18px)}
+
+/* niches strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;overflow:hidden}
+.mq{display:flex;gap:44px;width:max-content;animation:mq 34s linear infinite;list-style:none;font:700 18px Manrope;letter-spacing:-.01em;color:var(--ink2)}
+.mq li{display:flex;align-items:center;gap:44px;white-space:nowrap}
+.mq li::after{content:"✦";color:var(--blue);font-size:14px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:110px 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px;flex-wrap:wrap}
+.kick{display:flex;align-items:center;gap:10px;font:700 12.5px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+.kick b{background:var(--blue);color:#fff;border-radius:99px;padding:3px 9px;letter-spacing:0}
+h2{font-size:clamp(38px,5vw,68px)}
+h2 em{font-style:normal;color:var(--blue)}
+.sh p{max-width:430px;color:var(--ink2);font-size:18px}
+
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pain{background:var(--paper);border-radius:var(--r);padding:28px;border:1px solid var(--line)}
+.pain time{display:inline-block;font:800 30px Manrope;letter-spacing:-.03em;margin-bottom:14px}
+.pain:nth-child(1) time{color:var(--blue)}.pain:nth-child(2) time{color:var(--green)}.pain:nth-child(3) time{color:var(--orange)}
+.pain h3{font-size:21px;margin-bottom:8px}
+.pain p{color:var(--ink2);font-size:15.5px}
+
+/* live demo */
+.demo-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.tabs{display:inline-flex;background:var(--paper);border:1px solid var(--line);border-radius:99px;padding:5px;gap:4px;margin:28px 0 22px;flex-wrap:wrap}
+.tabs button{border:0;background:transparent;border-radius:99px;padding:10px 18px;font:600 14.5px Inter;color:var(--ink2);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.demo-l ul{list-style:none;display:flex;flex-direction:column;gap:12px;margin:8px 0 28px}
+.demo-l li{display:flex;gap:12px;align-items:flex-start;color:var(--ink2)}
+.demo-l li svg{color:var(--blue);margin-top:4px}
+.chat{background:var(--paper);border-radius:30px;box-shadow:0 50px 90px -50px rgba(11,13,18,.45),0 0 0 1px var(--line);display:flex;flex-direction:column;height:580px;overflow:hidden}
+.ch{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.ch .av{width:42px;height:42px;border-radius:14px;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 15px Manrope}
+.ch strong{display:block;font:700 15.5px Manrope}
+.ch span{font-size:12.5px;color:var(--green);font-weight:600}
+.ch .rst{white-space:nowrap;margin-left:auto;border:1px solid var(--line);background:var(--bg);border-radius:99px;font:600 12.5px Inter;padding:7px 12px;cursor:pointer;color:var(--ink2)}
+.msgs{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(180deg,#FAFBFD,#F5F7FB)}
+.m{max-width:84%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word;animation:in .3s var(--ease)}
+.m.bot{background:var(--paper);border:1px solid var(--line);border-bottom-left-radius:6px;align-self:flex-start}
+.m.me{background:var(--blue);color:#fff;border-bottom-right-radius:6px;align-self:flex-end}
+.m.sys{align-self:center;background:var(--green-soft);color:#0B6B3F;font-size:13px;font-weight:600;border-radius:99px;padding:7px 14px}
+.m.typ{color:var(--ink3);font-style:italic}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 14px 0;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:8px 13px;font:500 13.5px Inter;cursor:pointer;color:var(--ink)}
+.chips button:hover{border-color:var(--blue);color:var(--blue)}
+.cin{display:flex;gap:8px;padding:12px 14px 14px}
+.cin textarea{flex:1;resize:none;border:1px solid var(--line);border-radius:18px;padding:12px 14px;font:400 15px Inter;background:var(--bg);color:var(--ink);max-height:120px}
+.cin textarea:focus{outline:none;border-color:var(--blue);background:#fff}
+.send{width:48px;height:48px;border-radius:50%;border:0;background:var(--blue);color:#fff;display:grid;place-items:center;cursor:pointer;flex:none;align-self:flex-end}
+.send:disabled{opacity:.5}
+.cnote{font-size:12px;color:var(--ink3);text-align:center;padding:0 14px 12px}
+
+/* features bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.f{background:var(--paper);border-radius:var(--r);padding:28px;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.f .n{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:22px;margin-bottom:8px}
+.f h3{font-size:21px}
+.f p{color:var(--ink2);font-size:15.5px}
+.f.wide{grid-column:span 2}
+.f.blue{background:var(--blue);color:#fff;border-color:transparent}.f.blue p{color:rgba(255,255,255,.85)}
+.f.blue .n{background:rgba(255,255,255,.16)}
+.n.b{background:var(--blue-soft)}.n.g{background:var(--green-soft)}.n.o{background:var(--orange-soft)}
+.f .langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.f .langs span{font:600 13px Inter;background:rgba(255,255,255,.16);border-radius:99px;padding:6px 12px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{border-radius:28px;padding:30px;color:#fff;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.step small{font:800 14px Inter;opacity:.85}
+.step .big{position:absolute;right:-10px;top:-30px;font:800 180px/1 Manrope;opacity:.13;letter-spacing:-.06em}
+.step h3{font-size:30px;margin-bottom:12px}
+.step p{opacity:.92;font-size:16px}
+.step.bl{background:var(--blue)}.step.gr{background:var(--green)}.step.or{background:var(--orange)}
+
+/* pricing */
+.price{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px;align-items:stretch}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:18px}
+.plan .tag{align-self:flex-start;font:700 12px Inter;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:99px;background:var(--bg);color:var(--ink2)}
+.plan h3{font-size:24px}
+.plan .pp{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.plan .amt{font:800 54px/1 Manrope;letter-spacing:-.04em}
+.plan .amt.q{font-size:34px}
+.plan .pm{color:var(--ink2);font-size:15px}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:11px;flex:1}
+.plan li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px}
+.plan li svg{color:var(--green);margin-top:3px}
+.plan .btn{align-self:flex-start}
+.plan.top{background:var(--ink);color:#fff;border-color:transparent;position:relative;overflow:hidden}
+.plan.top::after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:var(--blue);filter:blur(110px);opacity:.55;right:-120px;top:-120px;pointer-events:none}
+.plan.top>*{position:relative;z-index:1}
+.plan.top .tag{background:var(--green);color:#05351F}
+.plan.top .pm{color:rgba(255,255,255,.7)}
+.pnote{display:flex;gap:10px;align-items:center;margin-top:20px;color:var(--ink2);font-size:15px}
+.pnote svg{color:var(--blue)}
+
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.why-l p{color:var(--ink2);font-size:18px;margin-top:22px;max-width:520px}
+.why-r{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.w{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.w .n{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:20px;margin-bottom:14px}
+.w h3{font-size:18px;margin-bottom:6px}
+.w p{font-size:15px;color:var(--ink2)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}
+details{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:4px 22px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;font:700 18px Manrope;letter-spacing:-.01em;padding:18px 34px 18px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font:600 18px Inter;color:var(--blue);transition:transform .25s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details p{color:var(--ink2);padding:0 0 20px;font-size:16px}
+
+/* form / end */
+.end{background:var(--ink);color:#fff;border-radius:36px;padding:60px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;position:relative;overflow:hidden}
+.end::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--blue);filter:blur(140px);opacity:.5;left:-180px;bottom:-260px}
+.end>*{position:relative;z-index:1}
+.end h2{color:#fff}
+.end h2 em{color:#8EA8FF}
+.end .sub{color:rgba(255,255,255,.72);margin-top:20px}
+.end ul{list-style:none;margin-top:26px;display:flex;flex-direction:column;gap:10px;color:rgba(255,255,255,.85);font-size:16px}
+.end li{display:flex;gap:10px;align-items:center}
+.end li svg{color:var(--green)}
+form.lead{background:var(--paper);color:var(--ink);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:12px}
+form.lead h3{font-size:22px;margin-bottom:4px}
+form.lead label{font:600 13.5px Inter;color:var(--ink2);display:flex;flex-direction:column;gap:6px}
+form.lead input{border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:13px 14px;font:400 16px Inter;color:var(--ink)}
+form.lead input:focus{outline:none;border-color:var(--blue);background:#fff}
+form.lead .btn{justify-content:space-between;margin-top:6px}
+form.lead .small{font-size:12.5px;color:var(--ink3)}
+form.lead .msg{font-size:14px;font-weight:600}
+form.lead .msg.ok{color:var(--green)}form.lead .msg.err{color:var(--orange)}
+
+footer{padding:40px 0 48px;display:grid;grid-template-columns:1fr auto;gap:18px 40px;color:var(--ink3);font-size:14px}
+footer a{color:var(--ink2)}
+footer .links{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+footer .legal{grid-column:1/-1;font-size:13px;line-height:1.6;border-top:1px solid var(--line);padding-top:18px}
+
+/* floating chat button */
+.fab{position:fixed;right:22px;bottom:22px;z-index:40;width:60px;height:60px;border-radius:50%;background:var(--blue);color:#fff;border:0;display:grid;place-items:center;cursor:pointer;box-shadow:0 18px 36px -12px var(--blue);transition:transform .2s var(--ease)}
+.fab:hover{transform:scale(1.06)}
+.fab svg{width:26px;height:26px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.rv,.b,.c-lead{opacity:1;transform:none}}
+
+@media (max-width:1080px){
+  nav{display:none}
+  .hero-g,.demo-g,.why,.faq,.end{grid-template-columns:1fr}
+  .col{height:560px;max-width:640px;width:100%;margin:0 auto}
+  .bento{grid-template-columns:1fr 1fr}
+  .price{grid-template-columns:1fr 1fr}.plan.top{grid-column:1/-1}
+}
+@media (max-width:700px){
+  .wrap{padding:0 18px}
+  .hd{height:66px}
+  .loc{display:none}
+  .hero{padding:26px 0 48px}
+  .sub{font-size:17px}
+  .col{height:470px}
+  .c-site{width:100%;height:330px;top:34px}
+  .c-page{display:none}.c-body{grid-template-columns:1fr}.c-chat{border-left:0}
+  .c-lead{display:none}
+  .c-steps{right:0;left:0;grid-template-columns:repeat(3,1fr);gap:8px}
+  .cs{height:118px;padding:11px}.cs b{font-size:14px}.cs span{display:none}
+  section{padding:76px 0}
+  .pains,.bento,.steps,.price,.why-r{grid-template-columns:1fr}
+  .f.wide{grid-column:auto}
+  .chat{height:540px}
+  .end{padding:32px 20px;border-radius:28px}
+  footer{grid-template-columns:1fr}footer .links{justify-content:flex-start}
+  .hd .btn .t2{display:none}
+  .fab{width:54px;height:54px;right:16px;bottom:16px}
+}
+</style>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-4IBOfF0ZsLuD0K5aDhLwW.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ar" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="snd" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v5M12 8h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="tg" viewBox="0 0 24 24"><path fill="#fff" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></symbol>
+</svg>
+
+<header id="hdr"><div class="wrap hd">
+  <a class="logo" href="#top"><span class="mk" aria-hidden="true">W</span><span>WhyNot<i>.</i></span></a>
+  <nav>
+    <a href="#how">How it works</a>
+    <a href="#demo">Live demo</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="hd-r">
+    <a class="loc" href="../" hreflang="uk" title="Українська версія">EN · <span aria-hidden="true">🌎</span></a>
+    <a class="btn p sm" href="#start" data-ev="Header CTA"><span>Free demo<span class="t2"> for your business</span></span><span class="ar"><svg class="ic"><use href="#ar"/></svg></span></a>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-g">
+  <div>
+    <span class="pill rv"><i></i>AI receptionist for local businesses</span>
+    <h1 class="rv">Your front desk, <em>awake 24/7.</em></h1>
+    <p class="sub rv">WhyNot builds AI receptionists for your website. It answers questions about your services and prices, offers free times, takes the customer's contact and sends every request to you instantly.</p>
+    <div class="ctas rv">
+      <a class="btn p" href="#start" data-ev="Hero CTA">Get a free demo <span class="ar"><svg class="ic"><use href="#ar"/></svg></span></a>
+      <a class="btn s" href="#demo">Try it live <span class="ar"><svg class="ic"><use href="#ar"/></svg></span></a>
+    </div>
+    <ul class="trust rv">
+      <li><svg class="ic"><use href="#ok"/></svg>Free demo on your real prices</li>
+      <li><svg class="ic"><use href="#ok"/></svg>Pay only after launch</li>
+      <li><svg class="ic"><use href="#ok"/></svg>No sales calls</li>
+    </ul>
+  </div>
+
+  <div class="col rv" aria-hidden="true">
+    <div class="c-tag">From demo to live in ~1 week</div>
+    <div class="c-site">
+      <div class="c-bar"><span></span><span></span><span></span><b>yourbusiness.com</b></div>
+      <div class="c-body">
+        <div class="c-page"><i class="t"></i><i></i><i style="width:85%"></i><i style="width:70%"></i><i class="b"></i></div>
+        <div class="c-chat" id="cchat">
+          <div class="c-ch"><em>AI</em><div>Front desk<small>● online</small></div></div>
+          <div class="b u">Hi! How much is teeth whitening? 🦷</div>
+          <div class="b a">In-office whitening is $399, about 90 min. Want me to find you a time this week?</div>
+          <div class="b u">Yes, Thursday after 5?</div>
+          <div class="b a">Thursday 5:30 pm is free ✓ What's your name and phone?</div>
+        </div>
+      </div>
+    </div>
+    <div class="c-lead" id="clead"><strong><span><svg width="12" height="12"><use href="#tg"/></svg></span>New request · 10:42 pm</strong><p>Sarah · (512) 555-0199<br>Teeth whitening · Thu 5:30 pm</p></div>
+    <div class="c-steps">
+      <div class="cs bl"><small>01</small><div><b>Free demo</b><span>In 1–2 days</span></div></div>
+      <div class="cs gr"><small>02</small><div><b>Test launch</b><span>Live in ~5 days</span></div></div>
+      <div class="cs or"><small>03</small><div><b>Pay after</b><span>When it works</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<div class="strip" aria-label="Who it's for"><ul class="mq">
+  <li>Dental clinics</li><li>Med spas</li><li>Auto detailing</li><li>Hair &amp; beauty salons</li><li>Clinics</li><li>Fitness studios</li><li>Auto repair</li>
+  <li aria-hidden="true">Dental clinics</li><li aria-hidden="true">Med spas</li><li aria-hidden="true">Auto detailing</li><li aria-hidden="true">Hair &amp; beauty salons</li><li aria-hidden="true">Clinics</li><li aria-hidden="true">Fitness studios</li><li aria-hidden="true">Auto repair</li>
+</ul></div>
+
+<section id="why-now"><div class="wrap">
+  <div class="sh rv">
+    <div><div class="kick"><b>01</b>The problem</div><h2>Customers write when <em>you're busy.</em></h2></div>
+    <p>Evenings, weekends, the middle of a procedure. A message that waits until tomorrow can turn into a booking somewhere else.</p>
+  </div>
+  <div class="pains">
+    <div class="pain rv"><time>10:40 pm</time><h3>Website message, no reply</h3><p>The office is closed, the question is simple: “How much is it and when can I come?” It waits until morning.</p></div>
+    <div class="pain rv"><time>Saturday</time><h3>Your team is off</h3><p>Weekend is when people finally have time to book. Nobody's there to answer.</p></div>
+    <div class="pain rv"><time>×10 a day</time><h3>Same questions, again</h3><p>Prices, hours, insurance, parking. Your front desk answers them over and over instead of serving clients.</p></div>
+  </div>
+</div></section>
+
+<section id="demo" style="padding-top:0"><div class="wrap demo-g">
+  <div class="demo-l rv">
+    <div class="kick"><b>02</b>Live demo</div>
+    <h2>Don't take our word. <em>Text it.</em></h2>
+    <div class="tabs" role="group" aria-label="Choose a demo">
+      <button type="button" data-bot="en_brightside" aria-pressed="true">Sample dental clinic</button>
+      <button type="button" data-bot="whynot_us" aria-pressed="false">Ask WhyNot</button>
+    </div>
+    <ul>
+      <li><svg class="ic"><use href="#ok"/></svg><span>This is a real AI, not a script. Ask anything in your own words.</span></li>
+      <li><svg class="ic"><use href="#ok"/></svg><span>Try booking a time, asking about insurance or writing in Spanish.</span></li>
+      <li><svg class="ic"><use href="#ok"/></svg><span>For your business, it learns your services, prices and rules.</span></li>
+    </ul>
+    <a class="btn s" href="https://whynot-leadmap1.onrender.com/en/brightside" target="_blank" rel="noopener" data-ev="Full demo page">See a full demo page <span class="ar"><svg class="ic"><use href="#ar"/></svg></span></a>
+  </div>
+  <div class="chat rv" id="chat" role="region" aria-label="Live AI chat">
+    <div class="ch"><div class="av" id="cav">B</div><div><strong id="cn">Brightside Dental · front desk</strong><span>● online · replies in seconds</span></div><button class="rst" id="rst" type="button">Start over</button></div>
+    <div class="msgs" id="msgs" aria-live="polite"></div>
+    <div class="chips" id="chips"></div>
+    <form class="cin" id="cf">
+      <textarea id="ct" rows="1" placeholder="Type like a customer…" aria-label="Message"></textarea>
+      <button class="send" id="cs" aria-label="Send"><svg class="ic"><use href="#snd"/></svg></button>
+    </form>
+    <div class="cnote" id="cnote">Sample clinic, illustrative prices · AI may make mistakes</div>
+  </div>
+</div></section>
+
+<section id="features" style="padding-top:0"><div class="wrap">
+  <div class="sh rv">
+    <div><div class="kick"><b>03</b>What it does</div><h2>Answers. Books. <em>Hands you the lead.</em></h2></div>
+    <p>One assistant on your website that handles the first conversation, so your team only talks to people who are ready.</p>
+  </div>
+  <div class="bento">
+    <div class="f wide blue rv"><div class="n">💬</div><h3>Talks like your best receptionist</h3><p>Understands questions in the customer's own words and replies in seconds, using only your services, prices and rules. If it doesn't know, it says it will check with the team.</p><div class="langs"><span>English</span><span>Español</span><span>+ other languages</span></div></div>
+    <div class="f rv"><div class="n g">🗓️</div><h3>Offers free times</h3><p>Suggests slots, takes name and phone or email, and confirms the request.</p></div>
+    <div class="f rv"><div class="n o">⚡</div><h3>Instant lead alerts</h3><p>Every request lands on your phone in Telegram the moment it's made.</p></div>
+    <div class="f rv"><div class="n b">🌙</div><h3>Knows your hours</h3><p>After hours it still takes the request and says your team will follow up.</p></div>
+    <div class="f rv"><div class="n g">🔁</div><h3>Reschedules &amp; cancels</h3><p>Collects the details and passes them to your team to confirm.</p></div>
+    <div class="f rv"><div class="n o">🙋</div><h3>Hands off to a human</h3><p>Complex question or complaint? It takes a callback request instead of arguing.</p></div>
+    <div class="f rv"><div class="n b">📄</div><h3>Full transcripts</h3><p>You see every conversation, so your team has context before replying.</p></div>
+  </div>
+</div></section>
+
+<section id="how" style="padding-top:0"><div class="wrap">
+  <div class="sh rv">
+    <div><div class="kick"><b>04</b>How it works</div><h2>Zero risk. <em>Three steps.</em></h2></div>
+    <p>No calls, no long meetings. You see your own assistant working before you pay anything.</p>
+  </div>
+  <div class="steps">
+    <div class="step bl rv"><span class="big" aria-hidden="true">1</span><small>STEP 01</small><div><h3>Free demo</h3><p>Send us your website. In 1–2 days you get a demo built on your real services and prices, plus a short screen recording.</p></div></div>
+    <div class="step gr rv"><span class="big" aria-hidden="true">2</span><small>STEP 02</small><div><h3>Test launch</h3><p>We add the chat to your website in about 5 days. Your team starts getting real requests.</p></div></div>
+    <div class="step or rv"><span class="big" aria-hidden="true">3</span><small>STEP 03</small><div><h3>Pay after launch</h3><p>You pay once you see it working. Then a small monthly fee covers support and AI usage.</p></div></div>
+  </div>
+</div></section>
+
+<section id="pricing" style="padding-top:0"><div class="wrap">
+  <div class="sh rv">
+    <div><div class="kick"><b>05</b>Pricing</div><h2>Simple, fixed <em>pricing.</em></h2></div>
+    <p>One-time launch fee plus a monthly fee. No hidden costs, no per-message charges.</p>
+  </div>
+  <div class="price">
+    <div class="plan top rv">
+      <span class="tag">Most popular</span>
+      <h3>AI Receptionist</h3>
+      <div class="pp"><span class="amt">from $600</span><span class="pm">launch + $40–60/mo</span></div>
+      <ul>
+        <li><svg class="ic"><use href="#ok"/></svg>AI chat on your website, trained on your services and prices</li>
+        <li><svg class="ic"><use href="#ok"/></svg>Answers 24/7 in English, Spanish and more</li>
+        <li><svg class="ic"><use href="#ok"/></svg>Offers free times and collects contacts</li>
+        <li><svg class="ic"><use href="#ok"/></svg>Instant lead alerts + full transcripts</li>
+        <li><svg class="ic"><use href="#ok"/></svg>Monthly support and AI usage included</li>
+      </ul>
+      <a class="btn p" href="#start" data-ev="Pricing CTA">Get a free demo <span class="ar"><svg class="ic"><use href="#ar"/></svg></span></a>
+    </div>
+    <div class="plan rv">
+      <span class="tag">Several locations</span>
+      <h3>Multi-location</h3>
+      <div class="pp"><span class="amt q">Custom quote</span></div>
+      <ul>
+        <li><svg class="ic"><use href="#ok"/></svg>One assistant that knows every location</li>
+        <li><svg class="ic"><use href="#ok"/></svg>Each request shows which location it’s for</li>
+        <li><svg class="ic"><use href="#ok"/></svg>Start with a pilot on a few locations</li>
+      </ul>
+      <a class="btn s" href="#start">Ask for a quote <span class="ar"><svg class="ic"><use href="#ar"/></svg></span></a>
+    </div>
+    <div class="plan rv">
+      <span class="tag">No website yet?</span>
+      <h3>Website + AI</h3>
+      <div class="pp"><span class="amt q">Custom quote</span></div>
+      <ul>
+        <li><svg class="ic"><use href="#ok"/></svg>A clean one-page website for your business</li>
+        <li><svg class="ic"><use href="#ok"/></svg>AI receptionist built in from day one</li>
+        <li><svg class="ic"><use href="#ok"/></svg>Mobile-friendly and fast</li>
+      </ul>
+      <a class="btn s" href="#start">Ask for a quote <span class="ar"><svg class="ic"><use href="#ar"/></svg></span></a>
+    </div>
+  </div>
+  <p class="pnote rv"><svg class="ic"><use href="#info"/></svg><span>Payment only after launch, when you've seen it work. Prices are fixed, we don't run discounts.</span></p>
+</div></section>
+
+<section id="about" style="padding-top:0"><div class="wrap why">
+  <div class="why-l rv">
+    <div class="kick"><b>06</b>Why WhyNot</div>
+    <h2>Small team. <em>Fast and personal.</em></h2>
+    <p>We're a remote team from Ukraine building AI receptionists for businesses around the world. You work directly with the founder, Roman, from the first demo to launch.</p>
+  </div>
+  <div class="why-r">
+    <div class="w rv"><div class="n" style="background:var(--blue-soft)">👀</div><h3>See it before you pay</h3><p>Your own demo first, payment only after launch.</p></div>
+    <div class="w rv"><div class="n" style="background:var(--green-soft)">🎯</div><h3>Built on your info</h3><p>Your services, prices and rules. Nothing made up.</p></div>
+    <div class="w rv"><div class="n" style="background:var(--orange-soft)">🎥</div><h3>No sales calls</h3><p>We send a short screen recording. You reply when it suits you.</p></div>
+    <div class="w rv"><div class="n" style="background:var(--blue-soft)">🛠️</div><h3>We maintain it</h3><p>Price changed? New service? Tell us and we update the assistant.</p></div>
+  </div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap faq">
+  <div class="rv"><div class="kick"><b>07</b>FAQ</div><h2>Good <em>questions.</em></h2></div>
+  <div class="rv">
+    <details open><summary>Will it replace my front desk?</summary><p>No. It handles the first conversation and the repeating questions, collects the request and passes it on. Your team confirms bookings and handles everything that needs a human.</p></details>
+    <details><summary>Will it make things up?</summary><p>It answers only from the information you give us: services, prices, hours, rules. If something isn't there, it says it will check with the team and offers to take the customer's contact.</p></details>
+    <details><summary>Where do the requests go?</summary><p>Right now, every request and the full conversation are sent instantly to Telegram on your phone. If you need another channel, tell us during the demo and we'll check what's possible for your case.</p></details>
+    <details><summary>Can it book directly into my calendar or booking system?</summary><p>Out of the box it offers free times and sends the request to your team to confirm. A direct connection depends on the system you use, so we look at it during the demo before promising anything.</p></details>
+    <details><summary>How much does it cost?</summary><p>From $600 for the launch plus $40–60 per month, which covers support and AI usage. Several locations or a new website: custom quote. You pay only after launch.</p></details>
+    <details><summary>Do I need to get on a call?</summary><p>No. Send your website, and we'll send back a demo and a short screen recording. Everything else can be done by email.</p></details>
+  </div>
+</div></section>
+
+<div class="wrap" id="start">
+  <div class="end rv">
+    <div>
+      <h2>Get your free demo <em>this week.</em></h2>
+      <p class="sub">Tell us your business and website. We'll build an AI receptionist on your real services and prices and email you a short video of it working.</p>
+      <ul>
+        <li><svg class="ic"><use href="#ok"/></svg>Ready in 1–2 business days</li>
+        <li><svg class="ic"><use href="#ok"/></svg>No calls, no obligation</li>
+        <li><svg class="ic"><use href="#ok"/></svg>Pay only after launch</li>
+      </ul>
+    </div>
+    <form class="lead" id="lf" novalidate>
+      <h3>Free demo request</h3>
+      <label>Business name<input name="biz" autocomplete="organization" placeholder="e.g. Brightside Dental" maxlength="120"></label>
+      <label>Website or Instagram<input name="site" autocomplete="url" placeholder="yourbusiness.com" maxlength="160"></label>
+      <label>Your email or phone<input name="contact" autocomplete="email" placeholder="you@yourbusiness.com" maxlength="120" required></label>
+      <button class="btn p" type="submit" id="lb">Send request <span class="ar"><svg class="ic"><use href="#ar"/></svg></span></button>
+      <p class="msg" id="lm" role="status"></p>
+      <p class="small">We'll only use this to send your demo. Prefer email? Write to <a href="mailto:ixwhynot1@gmail.com?subject=Free%20demo">ixwhynot1@gmail.com</a>.</p>
+    </form>
+  </div>
+
+  <footer>
+    <span>© 2026 WhyNot Agency · remote team based in Ukraine</span>
+    <span class="links"><a href="mailto:ixwhynot1@gmail.com">ixwhynot1@gmail.com</a><a href="https://instagram.com/whynotagency_bot" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/Noybioyetttt" target="_blank" rel="noopener">Telegram</a><a href="../" hreflang="uk">Українська</a></span>
+    <span class="legal">Got an email from us and don't want more? Just reply “unsubscribe” and we'll remove you right away. We don't sell or share your contact details. Demo examples on this page use a sample business and illustrative prices.</span>
+  </footer>
+</div>
+</main>
+
+<button class="fab" type="button" id="fab" aria-label="Chat with WhyNot AI"><svg><use href="#chat"/></svg></button>
+
+<script>
+(function () {
+  "use strict";
+  var API = "https://whynot-leadmap1.onrender.com/ai-chat";
+  var $ = function (id) { return document.getElementById(id); };
+  function ev(n) { try { plausible(n, { props: { page: "us" } }); } catch (e) { } }
+  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-ev]"); if (a) ev(a.getAttribute("data-ev")); });
+
+  // header shadow
+  var h = $("hdr"); function sc() { h.classList.toggle("sc", scrollY > 8); } addEventListener("scroll", sc, { passive: true }); sc();
+
+  // reveal
+  var RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }); }, { threshold: .1 }) : null;
+  document.querySelectorAll(".rv").forEach(function (e, i) { if (io && !RM) { e.style.transitionDelay = (i % 3) * 80 + "ms"; io.observe(e); } else e.classList.add("on"); });
+
+  // hero mock chat: bubbles appear one by one, then the lead card
+  var bs = document.querySelectorAll("#cchat .b"), lead = $("clead");
+  function play() {
+    bs.forEach(function (b) { b.classList.remove("on"); }); lead.classList.remove("on");
+    bs.forEach(function (b, i) { setTimeout(function () { b.classList.add("on"); }, RM ? 0 : 600 + i * 1100); });
+    setTimeout(function () { lead.classList.add("on"); }, RM ? 0 : 600 + bs.length * 1100);
+  }
+  play(); if (!RM) setInterval(play, 11000);
+
+  // live chat (two bots: sample clinic and WhyNot consultant)
+  var BOTS = {
+    en_brightside: { name: "Brightside Dental · front desk", av: "B", note: "Sample clinic, illustrative prices · AI may make mistakes",
+      hi: "Hi! I'm the online front desk of Brightside Dental 👋 Ask me about prices, insurance or a free time. I reply 24/7.",
+      chips: ["How much is a cleaning?", "Do you take my insurance?", "Toothache, can I come today?", "¿Hablan español?"] },
+    whynot_us: { name: "WhyNot · AI consultant", av: "W", note: "AI consultant · may make mistakes",
+      hi: "Hi! I'm the WhyNot AI consultant 👋 Tell me about your business and I'll show how an AI receptionist could work for you.",
+      chips: ["How much does it cost?", "How does the free demo work?", "I run a med spa", "Can it book appointments?"] }
+  };
+  var cur = "en_brightside", hist = { en_brightside: [], whynot_us: [] }, busy = false;
+  var msgs = $("msgs"), t = $("ct"), s = $("cs");
+  function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+  function add(cls, txt) { var m = el("div", "m " + cls, txt); msgs.appendChild(m); msgs.scrollTop = msgs.scrollHeight; return m; }
+  function chips(show) { var c = $("chips"); c.innerHTML = ""; if (!show) return; BOTS[cur].chips.forEach(function (q) { var b = el("button", null, q); b.type = "button"; b.addEventListener("click", function () { send(q); }); c.appendChild(b); }); }
+  function render() {
+    var B = BOTS[cur]; $("cn").textContent = B.name; $("cav").textContent = B.av; $("cnote").textContent = B.note;
+    msgs.innerHTML = ""; add("bot", B.hi); hist[cur].forEach(function (m) { add(m.role === "user" ? "me" : "bot", m.content); }); chips(!hist[cur].length);
+    document.querySelectorAll(".tabs button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-bot") === cur ? "true" : "false"); });
+  }
+  function send(q) {
+    q = String(q || "").trim(); if (!q || busy) return;
+    var bot = cur; busy = true; s.disabled = true; chips(false);
+    add("me", q); hist[bot].push({ role: "user", content: q }); t.value = ""; fit();
+    var ty = add("bot typ", "typing…");
+    if (hist[bot].length === 1) ev("AI chat used");
+    fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ bot: bot, messages: hist[bot].slice(-12) }) })
+      .then(function (r) { return r.json().then(function (j) { return { st: r.status, j: j }; }, function () { return { st: r.status, j: {} }; }); })
+      .then(function (x) {
+        ty.remove(); var j = x.j || {};
+        if (bot !== cur) return;
+        if (x.st === 429) return add("bot", "The demo has reached its message limit for today. Email us at ixwhynot1@gmail.com and we'll send you a personal demo 🙂");
+        if (!j.reply) return add("bot", "Sorry, I couldn't answer that right now. Try again, or email ixwhynot1@gmail.com.");
+        add("bot", j.reply); hist[bot].push({ role: "assistant", content: j.reply });
+        if (j.lead) { add("sys", bot === "whynot_us" ? "✅ Sent to Roman. He'll get back to you soon" : "✅ Request sent to the front desk (demo)"); ev("AI chat lead"); }
+      })
+      .catch(function () { ty.remove(); add("bot", "Connection hiccup. Please try again in a few seconds."); })
+      .then(function () { busy = false; s.disabled = false; });
+  }
+  function fit() { t.style.height = "auto"; t.style.height = Math.min(120, t.scrollHeight) + "px"; }
+  t.addEventListener("input", fit);
+  t.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(t.value); } });
+  $("cf").addEventListener("submit", function (e) { e.preventDefault(); send(t.value); });
+  $("rst").addEventListener("click", function () { hist[cur] = []; render(); });
+  document.querySelectorAll(".tabs button").forEach(function (b) { b.addEventListener("click", function () { cur = b.getAttribute("data-bot"); render(); }); });
+  $("fab").addEventListener("click", function () { cur = "whynot_us"; render(); $("demo").scrollIntoView({ behavior: RM ? "auto" : "smooth" }); setTimeout(function () { t.focus({ preventScroll: true }); }, 500); ev("FAB click"); });
+  render();
+  // wake the server early so the first answer is fast
+  try { fetch(API.replace(/\/ai-chat$/, "/health"), { mode: "no-cors" }).catch(function () { }); } catch (e) { }
+
+  // free demo form → Telegram (via the same server), email as fallback
+  var f = $("lf"), lm = $("lm"), lb = $("lb");
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var d = { want: 1, from: "us", biz: f.biz.value.trim(), site: f.site.value.trim(), contact: f.contact.value.trim() };
+    lm.className = "msg"; lm.textContent = "";
+    if (d.contact.replace(/[^\w@]/g, "").length < 5) { lm.className = "msg err"; lm.textContent = "Please add your email or phone so we can send the demo."; f.contact.focus(); return; }
+    lb.disabled = true;
+    fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(d) })
+      .then(function (r) { return r.json().catch(function () { return {}; }); }).catch(function () { return {}; })
+      .then(function (j) {
+        lb.disabled = false;
+        if (j && j.ok) { f.reset(); lm.className = "msg ok"; lm.textContent = "Thanks! Roman will email you within 1–2 business days 🙌"; ev("Demo form sent"); }
+        else { lm.className = "msg err"; lm.textContent = "Couldn't send right now. Please email ixwhynot1@gmail.com and we'll reply fast."; }
+      });
+  });
+})();
+</script>
+</body>
+</html>
