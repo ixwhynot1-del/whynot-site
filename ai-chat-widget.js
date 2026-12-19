@@ -3,6 +3,7 @@
      <script src="ai-chat-widget.js" defer></script>
    Необязательно: data-api="https://.../ai-chat"  data-bot="whynot|salon"  data-bottom="88" (отступ снизу, px)
    Открыть из кнопки: <button data-ai-open="salon">...</button>  или  WhyNotAI.open("salon")
+   Открыть и сразу задать вопрос: <button data-ai-open="salon" data-ai-ask="Скільки коштує манікюр?">
    Ключ ИИ живёт только на сервере (Render), в этом файле его нет. Если сервер спит или недоступен,
    чат отвечает из готовых ответов ниже, поэтому демо работает всегда. */
 (function () {
@@ -239,8 +240,8 @@
   $(".wnai-sw").onclick = function () { bot = bot === "salon" ? "whynot" : "salon"; paint(); render(); };
   $(".wnai-f").onsubmit = function (e) { e.preventDefault(); var v = inp.value; inp.value = ""; ask(v); };
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && P.classList.contains("on")) close(); });
-  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-ai-open]"); if (a) { e.preventDefault(); open(a.getAttribute("data-ai-open") || "whynot"); } });
+  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-ai-open]"); if (a) { e.preventDefault(); open(a.getAttribute("data-ai-open") || "whynot"); var q = a.getAttribute("data-ai-ask"); if (q) ask(q); } });
   new MutationObserver(function () { paint(); if (P.classList.contains("on")) render(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
   paint();
-  window.WhyNotAI = { open: open, close: close };
+  window.WhyNotAI = { open: open, close: close, ask: ask };
 })();
