@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /whynot-site/sites/
+Sitemap: https://ixwhynot1-del.github.io/whynot-site/sitemap.xml
